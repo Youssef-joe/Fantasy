@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "updated_at": "2026-11-29T15:22:48Z",
+  "updated_at": "2026-11-30T18:52:51Z",
   "top_n": 20,
   "live": [
     {
@@ -100,15 +100,113 @@
           "actual": 6
         }
       ]
+    },
+    {
+      "gameweek": 12,
+      "n": 498,
+      "mae": 1.4,
+      "baseline_mae": 1.502,
+      "top20_avg_points": 5.1,
+      "baseline_top20_avg_points": 3.9,
+      "oracle_top20_avg_points": 11.8,
+      "captain": {
+        "player_id": 154,
+        "web_name": "Palmer",
+        "team": "CHE",
+        "predicted": 5.42,
+        "actual": 2
+      },
+      "top_predicted": [
+        {
+          "player_id": 154,
+          "web_name": "Palmer",
+          "team": "CHE",
+          "position": "MID",
+          "predicted": 5.42,
+          "actual": 2
+        },
+        {
+          "player_id": 40,
+          "web_name": "Rogers",
+          "team": "CHE",
+          "position": "MID",
+          "predicted": 5.21,
+          "actual": 2
+        },
+        {
+          "player_id": 166,
+          "web_name": "N.Jackson",
+          "team": "AVL",
+          "position": "FWD",
+          "predicted": 4.91,
+          "actual": 2
+        },
+        {
+          "player_id": 124,
+          "web_name": "Groß",
+          "team": "BHA",
+          "position": "MID",
+          "predicted": 4.65,
+          "actual": 2
+        },
+        {
+          "player_id": 366,
+          "web_name": "Wirtz",
+          "team": "LIV",
+          "position": "MID",
+          "predicted": 4.55,
+          "actual": 7
+        },
+        {
+          "player_id": 379,
+          "web_name": "Isak",
+          "team": "LIV",
+          "position": "FWD",
+          "predicted": 4.53,
+          "actual": 2
+        },
+        {
+          "player_id": 68,
+          "web_name": "Tavernier",
+          "team": "BOU",
+          "position": "MID",
+          "predicted": 4.4,
+          "actual": 10
+        },
+        {
+          "player_id": 411,
+          "web_name": "Haaland",
+          "team": "MCI",
+          "position": "FWD",
+          "predicted": 4.37,
+          "actual": 9
+        },
+        {
+          "player_id": 295,
+          "web_name": "McBurnie",
+          "team": "HUL",
+          "position": "FWD",
+          "predicted": 4.37,
+          "actual": 12
+        },
+        {
+          "player_id": 346,
+          "web_name": "Calvert-Lewin",
+          "team": "LEE",
+          "position": "FWD",
+          "predicted": 4.21,
+          "actual": 7
+        }
+      ]
     }
   ],
   "live_summary": {
-    "gameweeks": 1,
-    "top20_avg_points": 4.25,
-    "baseline_top20_avg_points": 3.55,
-    "oracle_top20_avg_points": 11.45,
-    "mae": 1.502,
-    "baseline_mae": 1.589
+    "gameweeks": 2,
+    "top20_avg_points": 4.67,
+    "baseline_top20_avg_points": 3.72,
+    "oracle_top20_avg_points": 11.62,
+    "mae": 1.451,
+    "baseline_mae": 1.546
   },
   "backtest": [
     {
@@ -149,20 +247,20 @@
     },
     {
       "gameweek": 12,
-      "n": 674,
-      "mae": 1.116,
-      "baseline_mae": 1.162,
-      "top20_avg_points": 3.4,
-      "baseline_top20_avg_points": 2.9,
-      "oracle_top20_avg_points": 10.55
+      "n": 675,
+      "mae": 1.103,
+      "baseline_mae": 1.168,
+      "top20_avg_points": 4.6,
+      "baseline_top20_avg_points": 3.9,
+      "oracle_top20_avg_points": 11.8
     }
   ],
   "backtest_summary": {
     "gameweeks": 5,
-    "top20_avg_points": 4.61,
-    "baseline_top20_avg_points": 4.09,
-    "oracle_top20_avg_points": 10.66,
-    "mae": 1.102,
-    "baseline_mae": 1.182
+    "top20_avg_points": 4.85,
+    "baseline_top20_avg_points": 4.29,
+    "oracle_top20_avg_points": 10.91,
+    "mae": 1.099,
+    "baseline_mae": 1.183
   }
 }
