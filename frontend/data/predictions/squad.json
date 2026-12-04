@@ -2,51 +2,51 @@
   "season": "2026-27",
   "gameweek": 14,
   "budget": 100.0,
-  "generated_at": "2026-12-03T06:48:56Z",
+  "generated_at": "2026-12-04T14:37:35Z",
   "horizons": [
     {
       "squad": [
         426,
         453,
-        346,
-        411,
         236,
+        411,
+        346,
+        79,
         124,
-        249,
         115,
         60,
-        183,
-        230,
-        529,
-        566,
-        449,
-        57
+        45,
+        334,
+        226,
+        57,
+        598,
+        539
       ],
       "starting": [
-        529,
+        226,
         115,
         60,
-        230,
+        334,
         426,
         453,
         236,
         124,
-        346,
         411,
-        249
+        346,
+        79
       ],
       "bench": [
         57,
-        183,
-        566,
-        449
+        45,
+        598,
+        539
       ],
       "captain": 426,
       "vice_captain": 453,
       "formation": "3-4-3",
-      "cost": 99.8,
-      "points": 57.66,
-      "bench_points": 15.45,
+      "cost": 100.0,
+      "points": 56.29,
+      "bench_points": 14.85,
       "key": "gw",
       "label": "GW14",
       "gameweeks": [
@@ -58,120 +58,120 @@
           "team": "MUN",
           "position": "MID",
           "price": 11.6,
-          "points": 6.75,
-          "points_this_gw": 6.75
+          "points": 6.3,
+          "points_this_gw": 6.3
         },
         "453": {
           "web_name": "Barnes",
           "team": "NEW",
           "position": "MID",
           "price": 6.2,
-          "points": 5.04,
-          "points_this_gw": 5.04
-        },
-        "346": {
-          "web_name": "Calvert-Lewin",
-          "team": "LEE",
-          "position": "FWD",
-          "price": 6.1,
-          "points": 4.71,
-          "points_this_gw": 4.71
-        },
-        "411": {
-          "web_name": "Haaland",
-          "team": "MCI",
-          "position": "FWD",
-          "price": 15.7,
-          "points": 4.67,
-          "points_this_gw": 4.67
+          "points": 4.96,
+          "points_this_gw": 4.96
         },
         "236": {
           "web_name": "Dewsbury-Hall",
           "team": "EVE",
           "position": "MID",
           "price": 6.7,
-          "points": 4.62,
-          "points_this_gw": 4.62
+          "points": 4.63,
+          "points_this_gw": 4.63
+        },
+        "411": {
+          "web_name": "Haaland",
+          "team": "MCI",
+          "position": "FWD",
+          "price": 15.7,
+          "points": 4.47,
+          "points_this_gw": 4.47
+        },
+        "346": {
+          "web_name": "Calvert-Lewin",
+          "team": "LEE",
+          "position": "FWD",
+          "price": 6.1,
+          "points": 4.47,
+          "points_this_gw": 4.47
+        },
+        "79": {
+          "web_name": "Evanilson",
+          "team": "BOU",
+          "position": "FWD",
+          "price": 6.7,
+          "points": 4.43,
+          "points_this_gw": 4.43
         },
         "124": {
           "web_name": "Groß",
           "team": "BHA",
           "position": "MID",
           "price": 6.4,
-          "points": 4.42,
-          "points_this_gw": 4.42
-        },
-        "249": {
-          "web_name": "Barry",
-          "team": "EVE",
-          "position": "FWD",
-          "price": 5.7,
-          "points": 4.42,
-          "points_this_gw": 4.42
+          "points": 4.35,
+          "points_this_gw": 4.35
         },
         "115": {
           "web_name": "De Cuyper",
           "team": "BHA",
           "position": "DEF",
           "price": 5.6,
-          "points": 4.29,
-          "points_this_gw": 4.29
+          "points": 4.31,
+          "points_this_gw": 4.31
         },
         "60": {
           "web_name": "Hill",
           "team": "BOU",
           "position": "DEF",
           "price": 5.8,
-          "points": 4.14,
-          "points_this_gw": 4.14
+          "points": 4.2,
+          "points_this_gw": 4.2
         },
-        "183": {
-          "web_name": "Rudoni",
-          "team": "COV",
+        "45": {
+          "web_name": "McGinn",
+          "team": "AVL",
           "position": "MID",
-          "price": 5.0,
-          "points": 4.12,
-          "points_this_gw": 4.12
-        },
-        "230": {
-          "web_name": "Branthwaite",
-          "team": "EVE",
-          "position": "DEF",
           "price": 5.5,
+          "points": 4.06,
+          "points_this_gw": 4.06
+        },
+        "334": {
+          "web_name": "Muharemović",
+          "team": "LEE",
+          "position": "DEF",
+          "price": 5.3,
           "points": 3.94,
           "points_this_gw": 3.94
         },
-        "529": {
-          "web_name": "Roefs",
-          "team": "SUN",
+        "226": {
+          "web_name": "Pickford",
+          "team": "EVE",
           "position": "GKP",
-          "price": 4.8,
-          "points": 3.91,
-          "points_this_gw": 3.91
-        },
-        "566": {
-          "web_name": "Silva",
-          "team": "BOU",
-          "position": "DEF",
-          "price": 5.1,
-          "points": 3.9,
-          "points_this_gw": 3.9
-        },
-        "449": {
-          "web_name": "Hall",
-          "team": "NEW",
-          "position": "DEF",
-          "price": 5.1,
-          "points": 3.82,
-          "points_this_gw": 3.82
+          "price": 5.5,
+          "points": 3.93,
+          "points_this_gw": 3.93
         },
         "57": {
           "web_name": "Petrović",
           "team": "BOU",
           "position": "GKP",
           "price": 4.5,
-          "points": 3.61,
-          "points_this_gw": 3.61
+          "points": 3.77,
+          "points_this_gw": 3.77
+        },
+        "598": {
+          "web_name": "Elvedi",
+          "team": "LEE",
+          "position": "DEF",
+          "price": 4.5,
+          "points": 3.62,
+          "points_this_gw": 3.62
+        },
+        "539": {
+          "web_name": "O'Nien",
+          "team": "SUN",
+          "position": "DEF",
+          "price": 3.9,
+          "points": 3.4,
+          "points_this_gw": 3.4
         }
       }
     },
@@ -180,44 +180,44 @@
         426,
         453,
         346,
-        411,
         124,
+        366,
         115,
-        4,
-        15,
-        529,
-        400,
+        379,
         194,
-        57,
+        480,
+        4,
+        529,
+        1,
+        356,
         539,
-        656,
-        175
+        113
       ],
       "starting": [
-        529,
-        4,
+        1,
         115,
-        539,
+        4,
+        356,
         426,
-        453,
-        15,
-        400,
+        366,
         124,
-        411,
+        453,
+        480,
+        379,
         346
       ],
       "bench": [
-        57,
+        529,
+        539,
         194,
-        656,
-        175
+        113
       ],
       "captain": 426,
-      "vice_captain": 411,
+      "vice_captain": 366,
       "formation": "3-5-2",
-      "cost": 100.0,
-      "points": 166.13,
-      "bench_points": 34.9,
+      "cost": 99.9,
+      "points": 162.9,
+      "bench_points": 41.77,
       "key": "multi",
       "label": "GW14–16",
       "gameweeks": [
@@ -231,120 +231,120 @@
           "team": "MUN",
           "position": "MID",
           "price": 11.6,
-          "points": 17.26,
-          "points_this_gw": 6.75
+          "points": 16.06,
+          "points_this_gw": 6.3
         },
         "453": {
           "web_name": "Barnes",
           "team": "NEW",
           "position": "MID",
           "price": 6.2,
-          "points": 13.52,
-          "points_this_gw": 5.04
+          "points": 13.26,
+          "points_this_gw": 4.96
         },
         "346": {
           "web_name": "Calvert-Lewin",
           "team": "LEE",
           "position": "FWD",
           "price": 6.1,
-          "points": 12.46,
-          "points_this_gw": 4.71
-        },
-        "411": {
-          "web_name": "Haaland",
-          "team": "MCI",
-          "position": "FWD",
-          "price": 15.7,
-          "points": 17.03,
-          "points_this_gw": 4.67
+          "points": 12.0,
+          "points_this_gw": 4.47
         },
         "124": {
           "web_name": "Groß",
           "team": "BHA",
           "position": "MID",
           "price": 6.4,
-          "points": 13.2,
-          "points_this_gw": 4.42
+          "points": 13.7,
+          "points_this_gw": 4.35
+        },
+        "366": {
+          "web_name": "Wirtz",
+          "team": "LIV",
+          "position": "MID",
+          "price": 7.8,
+          "points": 14.71,
+          "points_this_gw": 4.35
         },
         "115": {
           "web_name": "De Cuyper",
           "team": "BHA",
           "position": "DEF",
           "price": 5.6,
-          "points": 12.89,
+          "points": 13.55,
+          "points_this_gw": 4.31
+        },
+        "379": {
+          "web_name": "Isak",
+          "team": "LIV",
+          "position": "FWD",
+          "price": 9.5,
+          "points": 14.43,
           "points_this_gw": 4.29
-        },
-        "4": {
-          "web_name": "Gabriel",
-          "team": "ARS",
-          "position": "DEF",
-          "price": 8.1,
-          "points": 14.07,
-          "points_this_gw": 4.0
-        },
-        "15": {
-          "web_name": "Ødegaard",
-          "team": "ARS",
-          "position": "MID",
-          "price": 6.7,
-          "points": 13.43,
-          "points_this_gw": 3.94
-        },
-        "529": {
-          "web_name": "Roefs",
-          "team": "SUN",
-          "position": "GKP",
-          "price": 4.8,
-          "points": 11.07,
-          "points_this_gw": 3.91
-        },
-        "400": {
-          "web_name": "Doku",
-          "team": "MCI",
-          "position": "MID",
-          "price": 7.5,
-          "points": 13.43,
-          "points_this_gw": 3.89
         },
         "194": {
           "web_name": "Thomas-Asante",
           "team": "COV",
           "position": "FWD",
           "price": 5.0,
-          "points": 9.61,
-          "points_this_gw": 3.78
+          "points": 10.23,
+          "points_this_gw": 4.05
         },
-        "57": {
-          "web_name": "Petrović",
-          "team": "BOU",
+        "480": {
+          "web_name": "Gibbs-White",
+          "team": "NFO",
+          "position": "MID",
+          "price": 7.9,
+          "points": 12.96,
+          "points_this_gw": 4.0
+        },
+        "4": {
+          "web_name": "Gabriel",
+          "team": "ARS",
+          "position": "DEF",
+          "price": 8.1,
+          "points": 13.08,
+          "points_this_gw": 3.86
+        },
+        "529": {
+          "web_name": "Roefs",
+          "team": "SUN",
           "position": "GKP",
-          "price": 4.5,
-          "points": 9.45,
-          "points_this_gw": 3.61
+          "price": 4.8,
+          "points": 10.86,
+          "points_this_gw": 3.6
+        },
+        "1": {
+          "web_name": "Raya",
+          "team": "ARS",
+          "position": "GKP",
+          "price": 6.2,
+          "points": 11.46,
+          "points_this_gw": 3.52
+        },
+        "356": {
+          "web_name": "Virgil",
+          "team": "LIV",
+          "position": "DEF",
+          "price": 6.5,
+          "points": 11.63,
+          "points_this_gw": 3.51
         },
         "539": {
           "web_name": "O'Nien",
           "team": "SUN",
           "position": "DEF",
           "price": 3.9,
-          "points": 10.51,
-          "points_this_gw": 3.47
+          "points": 10.81,
+          "points_this_gw": 3.4
         },
-        "656": {
-          "web_name": "Mfuni",
-          "team": "COV",
+        "113": {
+          "web_name": "F.Kadıoğlu",
+          "team": "BHA",
           "position": "DEF",
-          "price": 4.0,
-          "points": 8.61,
-          "points_this_gw": 3.44
-        },
-        "175": {
-          "web_name": "van Ewijk",
-          "team": "COV",
-          "position": "DEF",
-          "price": 3.9,
-          "points": 7.23,
-          "points_this_gw": 2.8
+          "price": 4.3,
+          "points": 9.87,
+          "points_this_gw": 3.11
         }
       }
     }
