@@ -2,222 +2,222 @@
   "season": "2026-27",
   "gameweek": 15,
   "budget": 100.0,
-  "generated_at": "2026-12-05T15:26:58Z",
+  "generated_at": "2026-12-06T15:29:28Z",
   "horizons": [
     {
       "squad": [
-        379,
-        368,
-        366,
-        154,
-        211,
-        40,
-        166,
-        201,
-        346,
-        469,
+        426,
+        453,
+        411,
+        480,
+        427,
+        124,
+        271,
+        37,
+        504,
         389,
-        28,
-        472,
-        88,
-        385
+        109,
+        597,
+        34,
+        194,
+        304
       ],
       "starting": [
-        28,
-        201,
-        469,
+        109,
+        37,
+        504,
         389,
-        368,
-        366,
-        154,
-        211,
-        40,
-        379,
-        166
+        426,
+        453,
+        480,
+        427,
+        124,
+        411,
+        271
       ],
       "bench": [
-        385,
-        346,
-        472,
-        88
+        597,
+        34,
+        194,
+        304
       ],
-      "captain": 379,
-      "vice_captain": 368,
+      "captain": 426,
+      "vice_captain": 453,
       "formation": "3-5-2",
-      "cost": 96.8,
-      "points": 40.87,
-      "bench_points": 9.02,
+      "cost": 100.0,
+      "points": 54.06,
+      "bench_points": 12.51,
       "key": "gw",
       "label": "GW15",
       "gameweeks": [
         15
       ],
       "players": {
-        "379": {
-          "web_name": "Isak",
-          "team": "LIV",
-          "position": "FWD",
-          "price": 9.5,
-          "points": 4.84,
-          "points_this_gw": 4.84
-        },
-        "368": {
-          "web_name": "Szoboszlai",
-          "team": "LIV",
+        "426": {
+          "web_name": "B.Fernandes",
+          "team": "MUN",
           "position": "MID",
-          "price": 6.8,
-          "points": 4.64,
-          "points_this_gw": 4.64
+          "price": 11.6,
+          "points": 6.2,
+          "points_this_gw": 6.2
         },
-        "366": {
-          "web_name": "Wirtz",
-          "team": "LIV",
+        "453": {
+          "web_name": "Barnes",
+          "team": "NEW",
+          "position": "MID",
+          "price": 6.4,
+          "points": 5.63,
+          "points_this_gw": 5.63
+        },
+        "411": {
+          "web_name": "Haaland",
+          "team": "MCI",
+          "position": "FWD",
+          "price": 15.7,
+          "points": 5.28,
+          "points_this_gw": 5.28
+        },
+        "480": {
+          "web_name": "Gibbs-White",
+          "team": "NFO",
           "position": "MID",
           "price": 7.9,
-          "points": 4.63,
-          "points_this_gw": 4.63
+          "points": 4.48,
+          "points_this_gw": 4.48
         },
-        "154": {
-          "web_name": "Palmer",
-          "team": "CHE",
+        "427": {
+          "web_name": "Mbeumo",
+          "team": "MUN",
           "position": "MID",
-          "price": 9.6,
-          "points": 3.25,
-          "points_this_gw": 3.25
+          "price": 7.7,
+          "points": 4.27,
+          "points_this_gw": 4.27
         },
-        "211": {
-          "web_name": "Yeremy",
-          "team": "CRY",
+        "124": {
+          "web_name": "Groß",
+          "team": "BHA",
           "position": "MID",
-          "price": 5.5,
-          "points": 3.1,
-          "points_this_gw": 3.1
+          "price": 6.4,
+          "points": 4.12,
+          "points_this_gw": 4.12
         },
-        "40": {
-          "web_name": "Rogers",
-          "team": "CHE",
-          "position": "MID",
-          "price": 8.1,
-          "points": 3.07,
-          "points_this_gw": 3.07
+        "271": {
+          "web_name": "Muniz",
+          "team": "FUL",
+          "position": "FWD",
+          "price": 5.3,
+          "points": 3.64,
+          "points_this_gw": 3.64
         },
-        "166": {
-          "web_name": "N.Jackson",
+        "37": {
+          "web_name": "Lindelöf",
           "team": "AVL",
-          "position": "FWD",
-          "price": 7.2,
-          "points": 3.0,
-          "points_this_gw": 3.0
-        },
-        "201": {
-          "web_name": "Muñoz",
-          "team": "NFO",
           "position": "DEF",
-          "price": 5.2,
-          "points": 2.58,
-          "points_this_gw": 2.58
+          "price": 4.5,
+          "points": 3.61,
+          "points_this_gw": 3.61
         },
-        "346": {
-          "web_name": "Calvert-Lewin",
-          "team": "LEE",
-          "position": "FWD",
-          "price": 6.2,
-          "points": 2.51,
-          "points_this_gw": 2.51
-        },
-        "469": {
-          "web_name": "N.Williams",
-          "team": "NFO",
+        "504": {
+          "web_name": "Vuskovic",
+          "team": "BHA",
           "position": "DEF",
-          "price": 4.8,
-          "points": 2.33,
-          "points_this_gw": 2.33
+          "price": 5.4,
+          "points": 3.58,
+          "points_this_gw": 3.58
         },
         "389": {
           "web_name": "Matheus N.",
           "team": "MCI",
           "position": "DEF",
           "price": 5.9,
-          "points": 2.32,
-          "points_this_gw": 2.32
+          "points": 3.56,
+          "points_this_gw": 3.56
         },
-        "28": {
-          "web_name": "Martinez",
-          "team": "CHE",
+        "109": {
+          "web_name": "Verbruggen",
+          "team": "BHA",
           "position": "GKP",
-          "price": 4.9,
-          "points": 2.27,
-          "points_this_gw": 2.27
+          "price": 4.8,
+          "points": 3.49,
+          "points_this_gw": 3.49
         },
-        "472": {
-          "web_name": "Murillo",
-          "team": "NFO",
-          "position": "DEF",
-          "price": 5.5,
-          "points": 2.25,
-          "points_this_gw": 2.25
-        },
-        "88": {
-          "web_name": "Kayode",
-          "team": "BRE",
-          "position": "DEF",
-          "price": 4.5,
-          "points": 2.24,
-          "points_this_gw": 2.24
-        },
-        "385": {
-          "web_name": "Trafford",
-          "team": "LEE",
+        "597": {
+          "web_name": "Suzuki",
+          "team": "AVL",
           "position": "GKP",
-          "price": 5.2,
-          "points": 2.02,
-          "points_this_gw": 2.02
+          "price": 5.1,
+          "points": 3.46,
+          "points_this_gw": 3.46
+        },
+        "34": {
+          "web_name": "Pau",
+          "team": "AVL",
+          "position": "DEF",
+          "price": 4.4,
+          "points": 3.29,
+          "points_this_gw": 3.29
+        },
+        "194": {
+          "web_name": "Thomas-Asante",
+          "team": "COV",
+          "position": "FWD",
+          "price": 5.0,
+          "points": 3.08,
+          "points_this_gw": 3.08
+        },
+        "304": {
+          "web_name": "O'Shea",
+          "team": "IPS",
+          "position": "DEF",
+          "price": 3.9,
+          "points": 2.68,
+          "points_this_gw": 2.68
         }
       }
     },
     {
       "squad": [
+        411,
+        480,
         379,
-        368,
+        124,
         366,
-        154,
-        40,
-        201,
-        346,
+        368,
+        37,
+        115,
         389,
-        28,
-        79,
-        388,
-        68,
-        385,
-        330,
-        230
+        472,
+        384,
+        534,
+        249,
+        613,
+        57
       ],
       "starting": [
-        28,
+        384,
         389,
-        330,
-        388,
+        115,
+        472,
+        480,
         366,
         368,
-        40,
-        154,
-        68,
+        124,
+        411,
         379,
-        346
+        249
       ],
       "bench": [
-        385,
-        79,
-        201,
-        230
+        57,
+        37,
+        534,
+        613
       ],
-      "captain": 379,
-      "vice_captain": 366,
-      "formation": "3-5-2",
-      "cost": 99.4,
-      "points": 131.69,
-      "bench_points": 28.58,
+      "captain": 411,
+      "vice_captain": 480,
+      "formation": "3-4-3",
+      "cost": 100.0,
+      "points": 156.04,
+      "bench_points": 34.87,
       "key": "multi",
       "label": "GW15–17",
       "gameweeks": [
@@ -226,125 +226,125 @@
         17
       ],
       "players": {
+        "411": {
+          "web_name": "Haaland",
+          "team": "MCI",
+          "position": "FWD",
+          "price": 15.7,
+          "points": 16.55,
+          "points_this_gw": 5.28
+        },
+        "480": {
+          "web_name": "Gibbs-White",
+          "team": "NFO",
+          "position": "MID",
+          "price": 7.9,
+          "points": 14.82,
+          "points_this_gw": 4.48
+        },
         "379": {
           "web_name": "Isak",
           "team": "LIV",
           "position": "FWD",
           "price": 9.5,
-          "points": 14.72,
-          "points_this_gw": 4.84
+          "points": 13.79,
+          "points_this_gw": 4.47
         },
-        "368": {
-          "web_name": "Szoboszlai",
-          "team": "LIV",
+        "124": {
+          "web_name": "Groß",
+          "team": "BHA",
           "position": "MID",
-          "price": 6.8,
-          "points": 14.02,
-          "points_this_gw": 4.64
+          "price": 6.4,
+          "points": 12.39,
+          "points_this_gw": 4.12
         },
         "366": {
           "web_name": "Wirtz",
           "team": "LIV",
           "position": "MID",
           "price": 7.9,
-          "points": 14.65,
-          "points_this_gw": 4.63
+          "points": 12.86,
+          "points_this_gw": 3.99
         },
-        "154": {
-          "web_name": "Palmer",
-          "team": "CHE",
+        "368": {
+          "web_name": "Szoboszlai",
+          "team": "LIV",
           "position": "MID",
-          "price": 9.6,
-          "points": 12.56,
-          "points_this_gw": 3.25
+          "price": 6.9,
+          "points": 12.8,
+          "points_this_gw": 3.98
         },
-        "40": {
-          "web_name": "Rogers",
-          "team": "CHE",
-          "position": "MID",
-          "price": 8.1,
-          "points": 12.7,
-          "points_this_gw": 3.07
-        },
-        "201": {
-          "web_name": "Muñoz",
-          "team": "NFO",
+        "37": {
+          "web_name": "Lindelöf",
+          "team": "AVL",
           "position": "DEF",
-          "price": 5.2,
-          "points": 6.83,
-          "points_this_gw": 2.58
+          "price": 4.5,
+          "points": 9.84,
+          "points_this_gw": 3.61
         },
-        "346": {
-          "web_name": "Calvert-Lewin",
-          "team": "LEE",
-          "position": "FWD",
-          "price": 6.2,
-          "points": 9.21,
-          "points_this_gw": 2.51
+        "115": {
+          "web_name": "De Cuyper",
+          "team": "BHA",
+          "position": "DEF",
+          "price": 5.7,
+          "points": 11.09,
+          "points_this_gw": 3.59
         },
         "389": {
           "web_name": "Matheus N.",
           "team": "MCI",
           "position": "DEF",
           "price": 5.9,
-          "points": 7.41,
-          "points_this_gw": 2.32
+          "points": 11.23,
+          "points_this_gw": 3.56
         },
-        "28": {
-          "web_name": "Martinez",
-          "team": "CHE",
-          "position": "GKP",
-          "price": 4.9,
-          "points": 8.43,
-          "points_this_gw": 2.27
-        },
-        "79": {
-          "web_name": "Evanilson",
-          "team": "BOU",
-          "position": "FWD",
-          "price": 6.8,
-          "points": 8.35,
-          "points_this_gw": 2.18
-        },
-        "388": {
-          "web_name": "Guéhi",
-          "team": "MCI",
-          "position": "DEF",
-          "price": 5.9,
-          "points": 6.89,
-          "points_this_gw": 2.17
-        },
-        "68": {
-          "web_name": "Tavernier",
-          "team": "BOU",
-          "position": "MID",
-          "price": 7.0,
-          "points": 9.38,
-          "points_this_gw": 2.16
-        },
-        "385": {
-          "web_name": "Trafford",
-          "team": "LEE",
-          "position": "GKP",
-          "price": 5.2,
-          "points": 6.59,
-          "points_this_gw": 2.02
-        },
-        "330": {
-          "web_name": "Bogle",
-          "team": "LEE",
-          "position": "DEF",
-          "price": 4.9,
-          "points": 7.0,
-          "points_this_gw": 1.84
-        },
-        "230": {
-          "web_name": "Branthwaite",
-          "team": "EVE",
+        "472": {
+          "web_name": "Murillo",
+          "team": "NFO",
           "position": "DEF",
           "price": 5.5,
-          "points": 6.81,
-          "points_this_gw": 1.71
+          "points": 10.78,
+          "points_this_gw": 3.43
+        },
+        "384": {
+          "web_name": "Donnarumma",
+          "team": "MCI",
+          "position": "GKP",
+          "price": 5.4,
+          "points": 10.77,
+          "points_this_gw": 3.29
+        },
+        "534": {
+          "web_name": "Hume",
+          "team": "SUN",
+          "position": "DEF",
+          "price": 4.1,
+          "points": 9.17,
+          "points_this_gw": 2.98
+        },
+        "249": {
+          "web_name": "Barry",
+          "team": "EVE",
+          "position": "FWD",
+          "price": 5.7,
+          "points": 12.41,
+          "points_this_gw": 2.81
+        },
+        "613": {
+          "web_name": "Ahoka",
+          "team": "SUN",
+          "position": "MID",
+          "price": 4.4,
+          "points": 6.98,
+          "points_this_gw": 2.32
+        },
+        "57": {
+          "web_name": "Petrović",
+          "team": "BOU",
+          "position": "GKP",
+          "price": 4.5,
+          "points": 8.88,
+          "points_this_gw": 2.11
         }
       }
     }
