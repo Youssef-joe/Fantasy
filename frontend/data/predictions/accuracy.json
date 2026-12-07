@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "updated_at": "2026-12-06T15:29:30Z",
+  "updated_at": "2026-12-07T18:56:41Z",
   "top_n": 20,
   "live": [
     {
@@ -296,15 +296,113 @@
           "actual": 7
         }
       ]
+    },
+    {
+      "gameweek": 14,
+      "n": 498,
+      "mae": 1.479,
+      "baseline_mae": 1.517,
+      "top20_avg_points": 4.5,
+      "baseline_top20_avg_points": 3.25,
+      "oracle_top20_avg_points": 11.25,
+      "captain": {
+        "player_id": 426,
+        "web_name": "B.Fernandes",
+        "team": "MUN",
+        "predicted": 6.3,
+        "actual": 16
+      },
+      "top_predicted": [
+        {
+          "player_id": 426,
+          "web_name": "B.Fernandes",
+          "team": "MUN",
+          "position": "MID",
+          "predicted": 6.3,
+          "actual": 16
+        },
+        {
+          "player_id": 453,
+          "web_name": "Barnes",
+          "team": "NEW",
+          "position": "MID",
+          "predicted": 4.96,
+          "actual": 2
+        },
+        {
+          "player_id": 236,
+          "web_name": "Dewsbury-Hall",
+          "team": "EVE",
+          "position": "MID",
+          "predicted": 4.63,
+          "actual": 10
+        },
+        {
+          "player_id": 411,
+          "web_name": "Haaland",
+          "team": "MCI",
+          "position": "FWD",
+          "predicted": 4.47,
+          "actual": 6
+        },
+        {
+          "player_id": 346,
+          "web_name": "Calvert-Lewin",
+          "team": "LEE",
+          "position": "FWD",
+          "predicted": 4.47,
+          "actual": 13
+        },
+        {
+          "player_id": 79,
+          "web_name": "Evanilson",
+          "team": "BOU",
+          "position": "FWD",
+          "predicted": 4.43,
+          "actual": 2
+        },
+        {
+          "player_id": 124,
+          "web_name": "Groß",
+          "team": "BHA",
+          "position": "MID",
+          "predicted": 4.35,
+          "actual": 3
+        },
+        {
+          "player_id": 366,
+          "web_name": "Wirtz",
+          "team": "LIV",
+          "position": "MID",
+          "predicted": 4.35,
+          "actual": 2
+        },
+        {
+          "player_id": 115,
+          "web_name": "De Cuyper",
+          "team": "BHA",
+          "position": "DEF",
+          "predicted": 4.31,
+          "actual": 6
+        },
+        {
+          "player_id": 68,
+          "web_name": "Tavernier",
+          "team": "BOU",
+          "position": "MID",
+          "predicted": 4.3,
+          "actual": 2
+        }
+      ]
     }
   ],
   "live_summary": {
-    "gameweeks": 3,
-    "top20_avg_points": 4.58,
-    "baseline_top20_avg_points": 3.83,
-    "oracle_top20_avg_points": 11.02,
-    "mae": 1.408,
-    "baseline_mae": 1.52
+    "gameweeks": 4,
+    "top20_avg_points": 4.56,
+    "baseline_top20_avg_points": 3.69,
+    "oracle_top20_avg_points": 11.07,
+    "mae": 1.425,
+    "baseline_mae": 1.519
   },
   "backtest": [
     {
@@ -346,19 +444,19 @@
     {
       "gameweek": 14,
       "n": 679,
-      "mae": 1.158,
-      "baseline_mae": 1.204,
-      "top20_avg_points": 4.2,
-      "baseline_top20_avg_points": 2.9,
-      "oracle_top20_avg_points": 11.1
+      "mae": 1.14,
+      "baseline_mae": 1.178,
+      "top20_avg_points": 4.5,
+      "baseline_top20_avg_points": 3.0,
+      "oracle_top20_avg_points": 11.25
     }
   ],
   "backtest_summary": {
     "gameweeks": 5,
-    "top20_avg_points": 4.61,
-    "baseline_top20_avg_points": 3.94,
-    "oracle_top20_avg_points": 11.02,
-    "mae": 1.109,
-    "baseline_mae": 1.182
+    "top20_avg_points": 4.67,
+    "baseline_top20_avg_points": 3.96,
+    "oracle_top20_avg_points": 11.05,
+    "mae": 1.106,
+    "baseline_mae": 1.177
   }
 }
