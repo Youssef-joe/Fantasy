@@ -8,7 +8,7 @@
     17
   ],
   "deadline_time": "2026-12-12T13:30:00Z",
-  "generated_at": "2026-12-07T18:56:38Z",
+  "generated_at": "2026-12-08T17:58:42Z",
   "data_source": "FPL API",
   "model": {
     "split": "by gameweek",
@@ -31,7 +31,7 @@
     "test_spearman": 0.735,
     "baseline_spearman": 0.713,
     "top20_avg_points": 4.67,
-    "baseline_top20_avg_points": 3.96,
+    "baseline_top20_avg_points": 4.01,
     "oracle_top20_avg_points": 11.05,
     "per_gameweek": [
       {
@@ -75,7 +75,7 @@
         "spearman": 0.741,
         "base_spearman": 0.692,
         "top": 4.4,
-        "base_top": 4.05,
+        "base_top": 4.1,
         "oracle_top": 9.8
       },
       {
@@ -86,7 +86,7 @@
         "spearman": 0.731,
         "base_spearman": 0.746,
         "top": 4.5,
-        "base_top": 3.0,
+        "base_top": 3.2,
         "oracle_top": 11.25
       }
     ],
@@ -94,7 +94,7 @@
     "loss": "poisson",
     "n_features": 26,
     "n_train": 96032,
-    "trained_at": "2026-12-07T18:56:35Z"
+    "trained_at": "2026-12-08T17:58:40Z"
   },
   "predictions": [
     {
@@ -141,7 +141,7 @@
       "points_horizon": 13.76,
       "web_name": "B.Fernandes",
       "price": 11.6,
-      "selected_by_percent": 20.5,
+      "selected_by_percent": 20.6,
       "chance_of_playing": 100,
       "news": null
     },
@@ -165,7 +165,7 @@
       "points_horizon": 17.23,
       "web_name": "Gabriel",
       "price": 8.2,
-      "selected_by_percent": 28.3,
+      "selected_by_percent": 28.4,
       "chance_of_playing": null,
       "news": null
     },
@@ -237,7 +237,7 @@
       "points_horizon": 11.75,
       "web_name": "Barnes",
       "price": 6.4,
-      "selected_by_percent": 21.3,
+      "selected_by_percent": 21.6,
       "chance_of_playing": null,
       "news": null
     },
@@ -261,7 +261,7 @@
       "points_horizon": 14.62,
       "web_name": "Wirtz",
       "price": 8.0,
-      "selected_by_percent": 33.3,
+      "selected_by_percent": 33.5,
       "chance_of_playing": 100,
       "news": null
     },
@@ -309,7 +309,7 @@
       "points_horizon": 12.71,
       "web_name": "Groß",
       "price": 6.4,
-      "selected_by_percent": 48.1,
+      "selected_by_percent": 48.0,
       "chance_of_playing": null,
       "news": null
     },
@@ -332,8 +332,8 @@
       "status": null,
       "points_horizon": 14.42,
       "web_name": "Gibbs-White",
-      "price": 7.9,
-      "selected_by_percent": 14.1,
+      "price": 8.0,
+      "selected_by_percent": 14.2,
       "chance_of_playing": 100,
       "news": null
     },
@@ -405,7 +405,7 @@
       "points_horizon": 12.62,
       "web_name": "Thiago",
       "price": 7.7,
-      "selected_by_percent": 6.2,
+      "selected_by_percent": 6.3,
       "chance_of_playing": 100,
       "news": null
     },
@@ -453,7 +453,7 @@
       "points_horizon": 9.91,
       "web_name": "Cunha",
       "price": 7.7,
-      "selected_by_percent": 5.8,
+      "selected_by_percent": 5.9,
       "chance_of_playing": null,
       "news": null
     },
@@ -549,7 +549,7 @@
       "points_horizon": 9.81,
       "web_name": "Mbeumo",
       "price": 7.7,
-      "selected_by_percent": 13.3,
+      "selected_by_percent": 13.2,
       "chance_of_playing": null,
       "news": null
     },
@@ -621,7 +621,7 @@
       "points_horizon": 11.86,
       "web_name": "Mukiele",
       "price": 5.3,
-      "selected_by_percent": 1.4,
+      "selected_by_percent": 1.5,
       "chance_of_playing": 100,
       "news": null
     },
@@ -765,7 +765,7 @@
       "points_horizon": 11.37,
       "web_name": "De Cuyper",
       "price": 5.7,
-      "selected_by_percent": 52.3,
+      "selected_by_percent": 52.4,
       "chance_of_playing": null,
       "news": null
     },
@@ -909,7 +909,7 @@
       "points_horizon": 10.37,
       "web_name": "Solanke",
       "price": 5.8,
-      "selected_by_percent": 1.1,
+      "selected_by_percent": 1.2,
       "chance_of_playing": null,
       "news": null
     },
@@ -1029,7 +1029,7 @@
       "points_horizon": 11.46,
       "web_name": "Ødegaard",
       "price": 6.6,
-      "selected_by_percent": 14.9,
+      "selected_by_percent": 14.8,
       "chance_of_playing": null,
       "news": null
     },
@@ -1077,7 +1077,7 @@
       "points_horizon": 13.39,
       "web_name": "Dewsbury-Hall",
       "price": 6.7,
-      "selected_by_percent": 6.9,
+      "selected_by_percent": 7.0,
       "chance_of_playing": null,
       "news": null
     },
@@ -1173,7 +1173,7 @@
       "points_horizon": 10.86,
       "web_name": "Vuskovic",
       "price": 5.4,
-      "selected_by_percent": 12.1,
+      "selected_by_percent": 12.2,
       "chance_of_playing": 100,
       "news": null
     },
@@ -1269,7 +1269,7 @@
       "points_horizon": 9.21,
       "web_name": "N.Jackson",
       "price": 7.1,
-      "selected_by_percent": 33.4,
+      "selected_by_percent": 33.2,
       "chance_of_playing": null,
       "news": null
     },
@@ -1365,7 +1365,7 @@
       "points_horizon": 12.86,
       "web_name": "Calvert-Lewin",
       "price": 6.3,
-      "selected_by_percent": 24.1,
+      "selected_by_percent": 24.3,
       "chance_of_playing": 100,
       "news": null
     },
@@ -1461,7 +1461,7 @@
       "points_horizon": 9.24,
       "web_name": "Rudoni",
       "price": 5.1,
-      "selected_by_percent": 3.8,
+      "selected_by_percent": 3.9,
       "chance_of_playing": 100,
       "news": null
     },
@@ -1533,7 +1533,7 @@
       "points_horizon": 13.46,
       "web_name": "Palmer",
       "price": 9.5,
-      "selected_by_percent": 17.9,
+      "selected_by_percent": 17.8,
       "chance_of_playing": 100,
       "news": null
     },
@@ -1557,7 +1557,7 @@
       "points_horizon": 10.57,
       "web_name": "Bruno G.",
       "price": 6.7,
-      "selected_by_percent": 1.9,
+      "selected_by_percent": 1.8,
       "chance_of_playing": 100,
       "news": null
     },
@@ -1605,7 +1605,7 @@
       "points_horizon": 10.47,
       "web_name": "Konsa",
       "price": 4.8,
-      "selected_by_percent": 21.8,
+      "selected_by_percent": 21.7,
       "chance_of_playing": 100,
       "news": null
     },
@@ -2085,7 +2085,7 @@
       "points_horizon": 9.85,
       "web_name": "Doku",
       "price": 7.5,
-      "selected_by_percent": 3.3,
+      "selected_by_percent": 3.2,
       "chance_of_playing": 100,
       "news": null
     },
@@ -2157,7 +2157,7 @@
       "points_horizon": 12.17,
       "web_name": "Rogers",
       "price": 8.0,
-      "selected_by_percent": 43.5,
+      "selected_by_percent": 43.2,
       "chance_of_playing": null,
       "news": null
     },
@@ -2181,7 +2181,7 @@
       "points_horizon": 8.35,
       "web_name": "Mateta",
       "price": 6.3,
-      "selected_by_percent": 1.6,
+      "selected_by_percent": 1.7,
       "chance_of_playing": 100,
       "news": null
     },
@@ -2493,7 +2493,7 @@
       "points_horizon": 11.91,
       "web_name": "Evanilson",
       "price": 6.8,
-      "selected_by_percent": 31.8,
+      "selected_by_percent": 31.7,
       "chance_of_playing": null,
       "news": null
     },
@@ -2810,30 +2810,6 @@
       "news": null
     },
     {
-      "player_id": 254,
-      "player_name": "Antonee Robinson",
-      "team": "FUL",
-      "position": "DEF",
-      "opponent": "BRE",
-      "is_home": "HOME",
-      "fixtures": [
-        {
-          "opponent": "BRE",
-          "is_home": "HOME",
-          "predicted_points": 2.85
-        }
-      ],
-      "predicted_points": 2.85,
-      "avg_last_5": 2.4,
-      "status": null,
-      "points_horizon": 7.52,
-      "web_name": "Robinson",
-      "price": 4.4,
-      "selected_by_percent": 1.1,
-      "chance_of_playing": 100,
-      "news": null
-    },
-    {
       "player_id": 261,
       "player_name": "Alex Iwobi",
       "team": "FUL",
@@ -2877,7 +2853,7 @@
       "points_horizon": 9.29,
       "web_name": "Semenyo",
       "price": 8.1,
-      "selected_by_percent": 5.1,
+      "selected_by_percent": 5.2,
       "chance_of_playing": 100,
       "news": null
     },
@@ -2901,7 +2877,7 @@
       "points_horizon": 8.75,
       "web_name": "Ahoka",
       "price": 4.4,
-      "selected_by_percent": 0.2,
+      "selected_by_percent": 0.3,
       "chance_of_playing": null,
       "news": null
     },
@@ -3047,6 +3023,30 @@
       "price": 5.8,
       "selected_by_percent": 9.5,
       "chance_of_playing": null,
+      "news": null
+    },
+    {
+      "player_id": 254,
+      "player_name": "Antonee Robinson",
+      "team": "FUL",
+      "position": "DEF",
+      "opponent": "BRE",
+      "is_home": "HOME",
+      "fixtures": [
+        {
+          "opponent": "BRE",
+          "is_home": "HOME",
+          "predicted_points": 2.77
+        }
+      ],
+      "predicted_points": 2.77,
+      "avg_last_5": 2.4,
+      "status": null,
+      "points_horizon": 7.34,
+      "web_name": "Robinson",
+      "price": 4.3,
+      "selected_by_percent": 1.1,
+      "chance_of_playing": 100,
       "news": null
     },
     {
@@ -3429,7 +3429,7 @@
       "points_horizon": 7.89,
       "web_name": "Cherki",
       "price": 7.5,
-      "selected_by_percent": 21.5,
+      "selected_by_percent": 21.4,
       "chance_of_playing": null,
       "news": null
     },
@@ -3525,7 +3525,7 @@
       "points_horizon": 8.34,
       "web_name": "Ndiaye",
       "price": 5.7,
-      "selected_by_percent": 4.5,
+      "selected_by_percent": 4.4,
       "chance_of_playing": null,
       "news": null
     },
@@ -3572,7 +3572,7 @@
       "status": null,
       "points_horizon": 7.48,
       "web_name": "Torp",
-      "price": 5.3,
+      "price": 5.2,
       "selected_by_percent": 0.1,
       "chance_of_playing": null,
       "news": null
@@ -3621,7 +3621,7 @@
       "points_horizon": 7.85,
       "web_name": "Calafiori",
       "price": 5.7,
-      "selected_by_percent": 41.9,
+      "selected_by_percent": 41.8,
       "chance_of_playing": 100,
       "news": null
     },
@@ -4125,7 +4125,7 @@
       "points_horizon": 9.79,
       "web_name": "Tavernier",
       "price": 7.0,
-      "selected_by_percent": 38.0,
+      "selected_by_percent": 37.9,
       "chance_of_playing": null,
       "news": null
     },
@@ -4221,7 +4221,7 @@
       "points_horizon": 9.22,
       "web_name": "Bogle",
       "price": 4.9,
-      "selected_by_percent": 11.8,
+      "selected_by_percent": 11.7,
       "chance_of_playing": 100,
       "news": null
     },
@@ -4317,7 +4317,7 @@
       "points_horizon": 7.11,
       "web_name": "Gvardiol",
       "price": 5.5,
-      "selected_by_percent": 17.8,
+      "selected_by_percent": 17.7,
       "chance_of_playing": 100,
       "news": null
     },
@@ -4989,7 +4989,7 @@
       "points_horizon": 7.1,
       "web_name": "Emegha",
       "price": 4.9,
-      "selected_by_percent": 1.1,
+      "selected_by_percent": 1.2,
       "chance_of_playing": 100,
       "news": null
     },
@@ -5037,7 +5037,7 @@
       "points_horizon": 4.9,
       "web_name": "Giles",
       "price": 4.0,
-      "selected_by_percent": 2.0,
+      "selected_by_percent": 1.9,
       "chance_of_playing": 100,
       "news": null
     },
@@ -5133,7 +5133,7 @@
       "points_horizon": 8.13,
       "web_name": "Gudmundsson",
       "price": 4.5,
-      "selected_by_percent": 0.1,
+      "selected_by_percent": 0.2,
       "chance_of_playing": 100,
       "news": null
     },
@@ -5780,7 +5780,7 @@
       "status": null,
       "points_horizon": 5.61,
       "web_name": "Hinshelwood",
-      "price": 5.9,
+      "price": 5.8,
       "selected_by_percent": 0.5,
       "chance_of_playing": 100,
       "news": null
@@ -6554,30 +6554,6 @@
       "news": null
     },
     {
-      "player_id": 46,
-      "player_name": "Ross Barkley",
-      "team": "AVL",
-      "position": "MID",
-      "opponent": "COV",
-      "is_home": "AWAY",
-      "fixtures": [
-        {
-          "opponent": "COV",
-          "is_home": "AWAY",
-          "predicted_points": 1.46
-        }
-      ],
-      "predicted_points": 1.46,
-      "avg_last_5": 0.8,
-      "status": null,
-      "points_horizon": 4.14,
-      "web_name": "Barkley",
-      "price": 4.9,
-      "selected_by_percent": 0.2,
-      "chance_of_playing": 100,
-      "news": null
-    },
-    {
       "player_id": 244,
       "player_name": "Harrison Armstrong",
       "team": "EVE",
@@ -6719,6 +6695,30 @@
       "price": 5.0,
       "selected_by_percent": 0.6,
       "chance_of_playing": null,
+      "news": null
+    },
+    {
+      "player_id": 46,
+      "player_name": "Ross Barkley",
+      "team": "AVL",
+      "position": "MID",
+      "opponent": "COV",
+      "is_home": "AWAY",
+      "fixtures": [
+        {
+          "opponent": "COV",
+          "is_home": "AWAY",
+          "predicted_points": 1.39
+        }
+      ],
+      "predicted_points": 1.39,
+      "avg_last_5": 0.8,
+      "status": null,
+      "points_horizon": 3.97,
+      "web_name": "Barkley",
+      "price": 4.8,
+      "selected_by_percent": 0.2,
+      "chance_of_playing": 100,
       "news": null
     },
     {
@@ -6909,7 +6909,7 @@
       "points_horizon": 4.25,
       "web_name": "Tzolis",
       "price": 6.0,
-      "selected_by_percent": 3.5,
+      "selected_by_percent": 3.4,
       "chance_of_playing": 100,
       "news": null
     },
@@ -7245,7 +7245,7 @@
       "points_horizon": 3.2,
       "web_name": "Wissa",
       "price": 5.8,
-      "selected_by_percent": 6.4,
+      "selected_by_percent": 6.3,
       "chance_of_playing": null,
       "news": null
     },
@@ -7514,30 +7514,6 @@
       "news": "Thigh injury - 75% chance of playing"
     },
     {
-      "player_id": 569,
-      "player_name": "Gonzalo García",
-      "team": "FUL",
-      "position": "FWD",
-      "opponent": "BRE",
-      "is_home": "HOME",
-      "fixtures": [
-        {
-          "opponent": "BRE",
-          "is_home": "HOME",
-          "predicted_points": 0.97
-        }
-      ],
-      "predicted_points": 0.97,
-      "avg_last_5": 1.0,
-      "status": null,
-      "points_horizon": 2.85,
-      "web_name": "Gonzalo",
-      "price": 5.7,
-      "selected_by_percent": 2.3,
-      "chance_of_playing": null,
-      "news": null
-    },
-    {
       "player_id": 431,
       "player_name": "Amad Diallo",
       "team": "MUN",
@@ -7559,6 +7535,30 @@
       "price": 5.7,
       "selected_by_percent": 0.3,
       "chance_of_playing": 100,
+      "news": null
+    },
+    {
+      "player_id": 569,
+      "player_name": "Gonzalo García",
+      "team": "FUL",
+      "position": "FWD",
+      "opponent": "BRE",
+      "is_home": "HOME",
+      "fixtures": [
+        {
+          "opponent": "BRE",
+          "is_home": "HOME",
+          "predicted_points": 0.94
+        }
+      ],
+      "predicted_points": 0.94,
+      "avg_last_5": 1.0,
+      "status": null,
+      "points_horizon": 2.76,
+      "web_name": "Gonzalo",
+      "price": 5.6,
+      "selected_by_percent": 2.3,
+      "chance_of_playing": null,
       "news": null
     },
     {
@@ -7596,15 +7596,15 @@
         {
           "opponent": "BOU",
           "is_home": "HOME",
-          "predicted_points": 0.93
+          "predicted_points": 0.91
         }
       ],
-      "predicted_points": 0.93,
+      "predicted_points": 0.91,
       "avg_last_5": 1.6,
       "status": null,
-      "points_horizon": 3.24,
+      "points_horizon": 3.22,
       "web_name": "White",
-      "price": 5.3,
+      "price": 5.2,
       "selected_by_percent": 3.3,
       "chance_of_playing": 100,
       "news": null
@@ -9026,6 +9026,30 @@
       "news": null
     },
     {
+      "player_id": 367,
+      "player_name": "Cody Gakpo",
+      "team": "LIV",
+      "position": "MID",
+      "opponent": "LEE",
+      "is_home": "HOME",
+      "fixtures": [
+        {
+          "opponent": "LEE",
+          "is_home": "HOME",
+          "predicted_points": 0.23
+        }
+      ],
+      "predicted_points": 0.23,
+      "avg_last_5": 0.6,
+      "status": "Doubtful",
+      "points_horizon": 0.76,
+      "web_name": "Gakpo",
+      "price": 7.0,
+      "selected_by_percent": 4.8,
+      "chance_of_playing": 50,
+      "news": "Calf injury - 50% chance of playing"
+    },
+    {
       "player_id": 147,
       "player_name": "Tosin Adarabioyo",
       "team": "TOT",
@@ -9237,7 +9261,7 @@
       "points_horizon": 0.49,
       "web_name": "Alderete",
       "price": 4.8,
-      "selected_by_percent": 0.2,
+      "selected_by_percent": 0.1,
       "chance_of_playing": 75,
       "news": "Illness - 75% chance of playing"
     },
@@ -10485,7 +10509,7 @@
       "points_horizon": 0.11,
       "web_name": "Dubravka",
       "price": 3.8,
-      "selected_by_percent": 13.2,
+      "selected_by_percent": 13.3,
       "chance_of_playing": null,
       "news": null
     },
@@ -12116,9 +12140,9 @@
       "web_name": "Gakpo",
       "team": "LIV",
       "position": "MID",
-      "status": "Injured",
-      "chance_of_playing": 0,
-      "news": "Calf injury - Expected back 12 Dec",
+      "status": "Doubtful",
+      "chance_of_playing": 50,
+      "news": "Calf injury - 50% chance of playing",
       "return_date": null
     },
     {
@@ -12155,17 +12179,6 @@
       "return_date": null
     },
     {
-      "player_id": 627,
-      "player_name": "Bradley Barcola",
-      "web_name": "Barcola",
-      "team": "LIV",
-      "position": "MID",
-      "status": "Suspended",
-      "chance_of_playing": 0,
-      "news": "Suspended until 19 Dec",
-      "return_date": null
-    },
-    {
       "player_id": 204,
       "player_name": "Tyrick Mitchell",
       "web_name": "Mitchell",
@@ -12174,6 +12187,17 @@
       "status": "Doubtful",
       "chance_of_playing": 75,
       "news": "Unspecified injury - 75% chance of playing",
+      "return_date": null
+    },
+    {
+      "player_id": 627,
+      "player_name": "Bradley Barcola",
+      "web_name": "Barcola",
+      "team": "LIV",
+      "position": "MID",
+      "status": "Suspended",
+      "chance_of_playing": 0,
+      "news": "Suspended until 19 Dec",
       "return_date": null
     },
     {
@@ -12617,17 +12641,6 @@
       "return_date": null
     },
     {
-      "player_id": 535,
-      "player_name": "Omar Alderete",
-      "web_name": "Alderete",
-      "team": "SUN",
-      "position": "DEF",
-      "status": "Doubtful",
-      "chance_of_playing": 75,
-      "news": "Illness - 75% chance of playing",
-      "return_date": null
-    },
-    {
       "player_id": 541,
       "player_name": "Thomas Meunier",
       "web_name": "Meunier",
@@ -12790,6 +12803,17 @@
       "status": "Injured",
       "chance_of_playing": 0,
       "news": "Hamstring injury - Expected back 2 Jan",
+      "return_date": null
+    },
+    {
+      "player_id": 535,
+      "player_name": "Omar Alderete",
+      "web_name": "Alderete",
+      "team": "SUN",
+      "position": "DEF",
+      "status": "Doubtful",
+      "chance_of_playing": 75,
+      "news": "Illness - 75% chance of playing",
       "return_date": null
     },
     {
@@ -13790,7 +13814,7 @@
       "White",
       "ARS",
       "DEF",
-      5.3,
+      5.2,
       "a"
     ],
     "11": [
@@ -14021,7 +14045,7 @@
       "Barkley",
       "AVL",
       "MID",
-      4.9,
+      4.8,
       "a"
     ],
     "47": [
@@ -14679,7 +14703,7 @@
       "Hinshelwood",
       "BHA",
       "MID",
-      5.9,
+      5.8,
       "a"
     ],
     "124": [
@@ -15204,7 +15228,7 @@
       "Amenda",
       "COV",
       "DEF",
-      3.9,
+      3.8,
       "i"
     ],
     "183": [
@@ -15246,7 +15270,7 @@
       "Torp",
       "COV",
       "MID",
-      5.3,
+      5.2,
       "a"
     ],
     "189": [
@@ -15827,7 +15851,7 @@
       "Robinson",
       "FUL",
       "DEF",
-      4.4,
+      4.3,
       "a"
     ],
     "255": [
@@ -15939,7 +15963,7 @@
       "Gonzalo",
       "FUL",
       "FWD",
-      5.7,
+      5.6,
       "a"
     ],
     "570": [
@@ -16892,7 +16916,7 @@
       "LIV",
       "MID",
       7.0,
-      "i"
+      "d"
     ],
     "368": [
       "Szoboszlai",
@@ -17843,7 +17867,7 @@
       "Gibbs-White",
       "NFO",
       "MID",
-      7.9,
+      8.0,
       "a"
     ],
     "482": [
