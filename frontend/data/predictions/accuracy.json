@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "updated_at": "2026-12-10T22:19:12Z",
+  "updated_at": "2026-12-11T23:10:14Z",
   "top_n": 20,
   "live": [
     {
@@ -438,7 +438,7 @@
       "mae": 1.032,
       "baseline_mae": 1.157,
       "top20_avg_points": 4.4,
-      "baseline_top20_avg_points": 4.05,
+      "baseline_top20_avg_points": 4.1,
       "oracle_top20_avg_points": 9.8
     },
     {
@@ -447,14 +447,14 @@
       "mae": 1.14,
       "baseline_mae": 1.178,
       "top20_avg_points": 4.5,
-      "baseline_top20_avg_points": 3.0,
+      "baseline_top20_avg_points": 3.2,
       "oracle_top20_avg_points": 11.25
     }
   ],
   "backtest_summary": {
     "gameweeks": 5,
     "top20_avg_points": 4.67,
-    "baseline_top20_avg_points": 3.96,
+    "baseline_top20_avg_points": 4.01,
     "oracle_top20_avg_points": 11.05,
     "mae": 1.106,
     "baseline_mae": 1.177
