@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "updated_at": "2026-12-15T01:12:23Z",
+  "updated_at": "2026-12-16T02:08:02Z",
   "top_n": 20,
   "live": [
     {
@@ -394,15 +394,113 @@
           "actual": 2
         }
       ]
+    },
+    {
+      "gameweek": 15,
+      "n": 502,
+      "mae": 1.513,
+      "baseline_mae": 1.548,
+      "top20_avg_points": 3.05,
+      "baseline_top20_avg_points": 4.1,
+      "oracle_top20_avg_points": 11.6,
+      "captain": {
+        "player_id": 411,
+        "web_name": "Haaland",
+        "team": "MCI",
+        "predicted": 5.65,
+        "actual": 6
+      },
+      "top_predicted": [
+        {
+          "player_id": 411,
+          "web_name": "Haaland",
+          "team": "MCI",
+          "position": "FWD",
+          "predicted": 5.65,
+          "actual": 6
+        },
+        {
+          "player_id": 426,
+          "web_name": "B.Fernandes",
+          "team": "MUN",
+          "position": "MID",
+          "predicted": 5.53,
+          "actual": 3
+        },
+        {
+          "player_id": 4,
+          "web_name": "Gabriel",
+          "team": "ARS",
+          "position": "DEF",
+          "predicted": 5.52,
+          "actual": 2
+        },
+        {
+          "player_id": 379,
+          "web_name": "Isak",
+          "team": "LIV",
+          "position": "FWD",
+          "predicted": 5.1,
+          "actual": 2
+        },
+        {
+          "player_id": 368,
+          "web_name": "Szoboszlai",
+          "team": "LIV",
+          "position": "MID",
+          "predicted": 4.65,
+          "actual": 3
+        },
+        {
+          "player_id": 453,
+          "web_name": "Barnes",
+          "team": "NEW",
+          "position": "MID",
+          "predicted": 4.61,
+          "actual": 3
+        },
+        {
+          "player_id": 366,
+          "web_name": "Wirtz",
+          "team": "LIV",
+          "position": "MID",
+          "predicted": 4.5,
+          "actual": 3
+        },
+        {
+          "player_id": 1,
+          "web_name": "Raya",
+          "team": "ARS",
+          "position": "GKP",
+          "predicted": 4.29,
+          "actual": 2
+        },
+        {
+          "player_id": 124,
+          "web_name": "Groß",
+          "team": "BHA",
+          "position": "MID",
+          "predicted": 4.17,
+          "actual": 10
+        },
+        {
+          "player_id": 480,
+          "web_name": "Gibbs-White",
+          "team": "NFO",
+          "position": "MID",
+          "predicted": 4.17,
+          "actual": 2
+        }
+      ]
     }
   ],
   "live_summary": {
-    "gameweeks": 4,
-    "top20_avg_points": 4.56,
-    "baseline_top20_avg_points": 3.69,
-    "oracle_top20_avg_points": 11.07,
-    "mae": 1.425,
-    "baseline_mae": 1.519
+    "gameweeks": 5,
+    "top20_avg_points": 4.26,
+    "baseline_top20_avg_points": 3.77,
+    "oracle_top20_avg_points": 11.18,
+    "mae": 1.443,
+    "baseline_mae": 1.525
   },
   "backtest": [
     {
