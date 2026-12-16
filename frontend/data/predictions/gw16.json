@@ -8,7 +8,7 @@
     18
   ],
   "deadline_time": "2026-12-19T11:00:00Z",
-  "generated_at": "2026-12-16T02:08:01Z",
+  "generated_at": "2026-12-16T16:57:33Z",
   "data_source": "FPL API",
   "model": {
     "split": "by gameweek",
@@ -94,7 +94,7 @@
     "loss": "poisson",
     "n_features": 26,
     "n_train": 96715,
-    "trained_at": "2026-12-16T02:07:58Z"
+    "trained_at": "2026-12-16T16:57:30Z"
   },
   "predictions": [
     {
@@ -141,7 +141,7 @@
       "points_horizon": 14.98,
       "web_name": "Gabriel",
       "price": 8.3,
-      "selected_by_percent": 29.6,
+      "selected_by_percent": 29.7,
       "chance_of_playing": null,
       "news": null
     },
@@ -237,7 +237,7 @@
       "points_horizon": 13.47,
       "web_name": "Groß",
       "price": 6.3,
-      "selected_by_percent": 48.6,
+      "selected_by_percent": 48.7,
       "chance_of_playing": null,
       "news": null
     },
@@ -261,7 +261,7 @@
       "points_horizon": 12.42,
       "web_name": "Isak",
       "price": 9.3,
-      "selected_by_percent": 26.6,
+      "selected_by_percent": 26.5,
       "chance_of_playing": 100,
       "news": null
     },
@@ -285,7 +285,7 @@
       "points_horizon": 13.17,
       "web_name": "Calvert-Lewin",
       "price": 6.4,
-      "selected_by_percent": 26.8,
+      "selected_by_percent": 26.9,
       "chance_of_playing": 100,
       "news": null
     },
@@ -309,7 +309,7 @@
       "points_horizon": 13.54,
       "web_name": "Ødegaard",
       "price": 6.6,
-      "selected_by_percent": 16.2,
+      "selected_by_percent": 16.4,
       "chance_of_playing": null,
       "news": null
     },
@@ -333,7 +333,7 @@
       "points_horizon": 14.88,
       "web_name": "Rogers",
       "price": 8.0,
-      "selected_by_percent": 41.1,
+      "selected_by_percent": 41.2,
       "chance_of_playing": null,
       "news": null
     },
@@ -405,7 +405,7 @@
       "points_horizon": 12.18,
       "web_name": "De Cuyper",
       "price": 5.7,
-      "selected_by_percent": 53.4,
+      "selected_by_percent": 53.5,
       "chance_of_playing": null,
       "news": null
     },
@@ -453,7 +453,7 @@
       "points_horizon": 12.29,
       "web_name": "Hill",
       "price": 5.9,
-      "selected_by_percent": 11.0,
+      "selected_by_percent": 11.2,
       "chance_of_playing": null,
       "news": null
     },
@@ -477,7 +477,7 @@
       "points_horizon": 12.12,
       "web_name": "Evanilson",
       "price": 6.7,
-      "selected_by_percent": 31.3,
+      "selected_by_percent": 31.4,
       "chance_of_playing": null,
       "news": null
     },
@@ -549,7 +549,7 @@
       "points_horizon": 11.9,
       "web_name": "Tavernier",
       "price": 6.9,
-      "selected_by_percent": 36.9,
+      "selected_by_percent": 37.0,
       "chance_of_playing": null,
       "news": null
     },
@@ -573,7 +573,7 @@
       "points_horizon": 12.52,
       "web_name": "Raya",
       "price": 6.2,
-      "selected_by_percent": 42.6,
+      "selected_by_percent": 42.5,
       "chance_of_playing": 100,
       "news": null
     },
@@ -693,7 +693,7 @@
       "points_horizon": 11.91,
       "web_name": "Vuskovic",
       "price": 5.5,
-      "selected_by_percent": 13.7,
+      "selected_by_percent": 13.8,
       "chance_of_playing": 100,
       "news": null
     },
@@ -765,7 +765,7 @@
       "points_horizon": 11.31,
       "web_name": "Muharemović",
       "price": 5.4,
-      "selected_by_percent": 13.1,
+      "selected_by_percent": 13.3,
       "chance_of_playing": null,
       "news": null
     },
@@ -861,7 +861,7 @@
       "points_horizon": 11.56,
       "web_name": "Trafford",
       "price": 5.2,
-      "selected_by_percent": 10.5,
+      "selected_by_percent": 10.6,
       "chance_of_playing": null,
       "news": null
     },
@@ -933,7 +933,7 @@
       "points_horizon": 10.79,
       "web_name": "Kluivert",
       "price": 5.9,
-      "selected_by_percent": 1.2,
+      "selected_by_percent": 1.3,
       "chance_of_playing": 100,
       "news": null
     },
@@ -1149,7 +1149,7 @@
       "points_horizon": 13.47,
       "web_name": "Neto",
       "price": 6.5,
-      "selected_by_percent": 4.5,
+      "selected_by_percent": 4.6,
       "chance_of_playing": null,
       "news": null
     },
@@ -1413,7 +1413,7 @@
       "points_horizon": 10.44,
       "web_name": "Bogle",
       "price": 4.9,
-      "selected_by_percent": 11.8,
+      "selected_by_percent": 11.9,
       "chance_of_playing": 100,
       "news": null
     },
@@ -1437,7 +1437,7 @@
       "points_horizon": 9.88,
       "web_name": "Kerkez",
       "price": 5.2,
-      "selected_by_percent": 1.8,
+      "selected_by_percent": 1.7,
       "chance_of_playing": null,
       "news": null
     },
@@ -1461,7 +1461,7 @@
       "points_horizon": 9.91,
       "web_name": "Petrović",
       "price": 4.5,
-      "selected_by_percent": 3.7,
+      "selected_by_percent": 3.8,
       "chance_of_playing": null,
       "news": null
     },
@@ -1557,7 +1557,7 @@
       "points_horizon": 11.59,
       "web_name": "Lewis-Potter",
       "price": 5.6,
-      "selected_by_percent": 3.3,
+      "selected_by_percent": 3.4,
       "chance_of_playing": null,
       "news": null
     },
@@ -1581,7 +1581,7 @@
       "points_horizon": 10.56,
       "web_name": "McGinn",
       "price": 5.4,
-      "selected_by_percent": 3.8,
+      "selected_by_percent": 3.7,
       "chance_of_playing": null,
       "news": null
     },
@@ -1677,7 +1677,7 @@
       "points_horizon": 16.23,
       "web_name": "B.Fernandes",
       "price": 11.7,
-      "selected_by_percent": 20.8,
+      "selected_by_percent": 20.7,
       "chance_of_playing": 100,
       "news": null
     },
@@ -1797,7 +1797,7 @@
       "points_horizon": 11.31,
       "web_name": "Barnes",
       "price": 6.5,
-      "selected_by_percent": 24.2,
+      "selected_by_percent": 24.1,
       "chance_of_playing": null,
       "news": null
     },
@@ -2301,7 +2301,7 @@
       "points_horizon": 9.79,
       "web_name": "Kayode",
       "price": 4.5,
-      "selected_by_percent": 6.7,
+      "selected_by_percent": 6.8,
       "chance_of_playing": null,
       "news": null
     },
@@ -3141,7 +3141,7 @@
       "points_horizon": 8.89,
       "web_name": "Tzolakis",
       "price": 4.7,
-      "selected_by_percent": 14.3,
+      "selected_by_percent": 14.4,
       "chance_of_playing": null,
       "news": null
     },
@@ -3981,7 +3981,7 @@
       "points_horizon": 7.72,
       "web_name": "Schade",
       "price": 5.8,
-      "selected_by_percent": 7.4,
+      "selected_by_percent": 7.3,
       "chance_of_playing": 100,
       "news": null
     },
@@ -4533,7 +4533,7 @@
       "points_horizon": 6.67,
       "web_name": "Williams-Barnett",
       "price": 4.4,
-      "selected_by_percent": 0.7,
+      "selected_by_percent": 0.6,
       "chance_of_playing": null,
       "news": null
     },
@@ -4605,7 +4605,7 @@
       "points_horizon": 5.51,
       "web_name": "Gomez",
       "price": 4.9,
-      "selected_by_percent": 0.0,
+      "selected_by_percent": 0.1,
       "chance_of_playing": 100,
       "news": null
     },
@@ -5469,7 +5469,7 @@
       "points_horizon": 4.78,
       "web_name": "Wissa",
       "price": 5.7,
-      "selected_by_percent": 6.1,
+      "selected_by_percent": 6.0,
       "chance_of_playing": null,
       "news": null
     },
@@ -5853,7 +5853,7 @@
       "points_horizon": 5.18,
       "web_name": "Cherki",
       "price": 7.5,
-      "selected_by_percent": 19.2,
+      "selected_by_percent": 19.1,
       "chance_of_playing": null,
       "news": null
     },
@@ -6549,7 +6549,7 @@
       "points_horizon": 4.19,
       "web_name": "Yarmoliuk",
       "price": 4.6,
-      "selected_by_percent": 0.4,
+      "selected_by_percent": 0.3,
       "chance_of_playing": 75,
       "news": "Concussion - 75% chance of playing"
     },
@@ -7293,7 +7293,7 @@
       "points_horizon": 2.93,
       "web_name": "Konsa",
       "price": 4.6,
-      "selected_by_percent": 18.7,
+      "selected_by_percent": 18.6,
       "chance_of_playing": 100,
       "news": null
     },
@@ -7413,7 +7413,7 @@
       "points_horizon": 2.94,
       "web_name": "Virgil",
       "price": 6.5,
-      "selected_by_percent": 13.8,
+      "selected_by_percent": 13.7,
       "chance_of_playing": 50,
       "news": "Knee injury - 50% chance of playing"
     },
@@ -7701,7 +7701,7 @@
       "points_horizon": 2.92,
       "web_name": "Van Hecke",
       "price": 5.3,
-      "selected_by_percent": 23.2,
+      "selected_by_percent": 23.0,
       "chance_of_playing": 75,
       "news": "Illness - 75% chance of playing"
     },
@@ -12690,17 +12690,6 @@
       "return_date": null
     },
     {
-      "player_id": 102,
-      "player_name": "Yehor Yarmoliuk",
-      "web_name": "Yarmoliuk",
-      "team": "BRE",
-      "position": "MID",
-      "status": "Doubtful",
-      "chance_of_playing": 75,
-      "news": "Concussion - 75% chance of playing",
-      "return_date": null
-    },
-    {
       "player_id": 148,
       "player_name": "Jorrel Hato",
       "web_name": "Hato",
@@ -12764,6 +12753,17 @@
       "status": "Injured",
       "chance_of_playing": 0,
       "news": "Knock - Unknown return date",
+      "return_date": null
+    },
+    {
+      "player_id": 102,
+      "player_name": "Yehor Yarmoliuk",
+      "web_name": "Yarmoliuk",
+      "team": "BRE",
+      "position": "MID",
+      "status": "Doubtful",
+      "chance_of_playing": 75,
+      "news": "Concussion - 75% chance of playing",
       "return_date": null
     },
     {
