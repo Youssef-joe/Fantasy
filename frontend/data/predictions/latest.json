@@ -8,7 +8,7 @@
     18
   ],
   "deadline_time": "2026-12-19T11:00:00Z",
-  "generated_at": "2026-12-16T16:57:33Z",
+  "generated_at": "2026-12-17T12:44:26Z",
   "data_source": "FPL API",
   "model": {
     "split": "by gameweek",
@@ -31,7 +31,7 @@
     "test_spearman": 0.722,
     "baseline_spearman": 0.708,
     "top20_avg_points": 4.36,
-    "baseline_top20_avg_points": 3.76,
+    "baseline_top20_avg_points": 3.72,
     "oracle_top20_avg_points": 11.18,
     "per_gameweek": [
       {
@@ -64,7 +64,7 @@
         "spearman": 0.738,
         "base_spearman": 0.692,
         "top": 4.3,
-        "base_top": 4.1,
+        "base_top": 4.05,
         "oracle_top": 9.8
       },
       {
@@ -75,7 +75,7 @@
         "spearman": 0.734,
         "base_spearman": 0.746,
         "top": 5.15,
-        "base_top": 3.2,
+        "base_top": 3.0,
         "oracle_top": 11.25
       },
       {
@@ -86,7 +86,7 @@
         "spearman": 0.685,
         "base_spearman": 0.687,
         "top": 3.2,
-        "base_top": 4.05,
+        "base_top": 4.1,
         "oracle_top": 11.6
       }
     ],
@@ -94,7 +94,7 @@
     "loss": "poisson",
     "n_features": 26,
     "n_train": 96715,
-    "trained_at": "2026-12-16T16:57:30Z"
+    "trained_at": "2026-12-17T12:44:23Z"
   },
   "predictions": [
     {
@@ -141,7 +141,7 @@
       "points_horizon": 14.98,
       "web_name": "Gabriel",
       "price": 8.3,
-      "selected_by_percent": 29.7,
+      "selected_by_percent": 29.8,
       "chance_of_playing": null,
       "news": null
     },
@@ -189,8 +189,32 @@
       "points_horizon": 14.8,
       "web_name": "Haaland",
       "price": 15.8,
-      "selected_by_percent": 78.0,
+      "selected_by_percent": 78.1,
       "chance_of_playing": 100,
+      "news": null
+    },
+    {
+      "player_id": 15,
+      "player_name": "Martin Ødegaard",
+      "team": "ARS",
+      "position": "MID",
+      "opponent": "MUN",
+      "is_home": "HOME",
+      "fixtures": [
+        {
+          "opponent": "MUN",
+          "is_home": "HOME",
+          "predicted_points": 5.01
+        }
+      ],
+      "predicted_points": 5.01,
+      "avg_last_5": 5.0,
+      "status": null,
+      "points_horizon": 14.4,
+      "web_name": "Ødegaard",
+      "price": 6.7,
+      "selected_by_percent": 16.8,
+      "chance_of_playing": null,
       "news": null
     },
     {
@@ -213,7 +237,7 @@
       "points_horizon": 12.84,
       "web_name": "Szoboszlai",
       "price": 6.9,
-      "selected_by_percent": 17.6,
+      "selected_by_percent": 17.5,
       "chance_of_playing": 100,
       "news": null
     },
@@ -237,7 +261,7 @@
       "points_horizon": 13.47,
       "web_name": "Groß",
       "price": 6.3,
-      "selected_by_percent": 48.7,
+      "selected_by_percent": 48.8,
       "chance_of_playing": null,
       "news": null
     },
@@ -261,7 +285,7 @@
       "points_horizon": 12.42,
       "web_name": "Isak",
       "price": 9.3,
-      "selected_by_percent": 26.5,
+      "selected_by_percent": 26.3,
       "chance_of_playing": 100,
       "news": null
     },
@@ -285,32 +309,8 @@
       "points_horizon": 13.17,
       "web_name": "Calvert-Lewin",
       "price": 6.4,
-      "selected_by_percent": 26.9,
+      "selected_by_percent": 27.1,
       "chance_of_playing": 100,
-      "news": null
-    },
-    {
-      "player_id": 15,
-      "player_name": "Martin Ødegaard",
-      "team": "ARS",
-      "position": "MID",
-      "opponent": "MUN",
-      "is_home": "HOME",
-      "fixtures": [
-        {
-          "opponent": "MUN",
-          "is_home": "HOME",
-          "predicted_points": 4.71
-        }
-      ],
-      "predicted_points": 4.71,
-      "avg_last_5": 5.0,
-      "status": null,
-      "points_horizon": 13.54,
-      "web_name": "Ødegaard",
-      "price": 6.6,
-      "selected_by_percent": 16.4,
-      "chance_of_playing": null,
       "news": null
     },
     {
@@ -453,7 +453,7 @@
       "points_horizon": 12.29,
       "web_name": "Hill",
       "price": 5.9,
-      "selected_by_percent": 11.2,
+      "selected_by_percent": 11.5,
       "chance_of_playing": null,
       "news": null
     },
@@ -477,7 +477,7 @@
       "points_horizon": 12.12,
       "web_name": "Evanilson",
       "price": 6.7,
-      "selected_by_percent": 31.4,
+      "selected_by_percent": 31.5,
       "chance_of_playing": null,
       "news": null
     },
@@ -501,7 +501,7 @@
       "points_horizon": 12.56,
       "web_name": "Havertz",
       "price": 7.4,
-      "selected_by_percent": 5.9,
+      "selected_by_percent": 6.0,
       "chance_of_playing": 100,
       "news": null
     },
@@ -549,7 +549,7 @@
       "points_horizon": 11.9,
       "web_name": "Tavernier",
       "price": 6.9,
-      "selected_by_percent": 37.0,
+      "selected_by_percent": 37.1,
       "chance_of_playing": null,
       "news": null
     },
@@ -693,7 +693,7 @@
       "points_horizon": 11.91,
       "web_name": "Vuskovic",
       "price": 5.5,
-      "selected_by_percent": 13.8,
+      "selected_by_percent": 13.9,
       "chance_of_playing": 100,
       "news": null
     },
@@ -717,7 +717,7 @@
       "points_horizon": 11.79,
       "web_name": "Madueke",
       "price": 6.2,
-      "selected_by_percent": 0.9,
+      "selected_by_percent": 0.8,
       "chance_of_playing": 100,
       "news": null
     },
@@ -741,7 +741,7 @@
       "points_horizon": 12.24,
       "web_name": "Dewsbury-Hall",
       "price": 6.7,
-      "selected_by_percent": 7.1,
+      "selected_by_percent": 7.0,
       "chance_of_playing": null,
       "news": null
     },
@@ -765,7 +765,7 @@
       "points_horizon": 11.31,
       "web_name": "Muharemović",
       "price": 5.4,
-      "selected_by_percent": 13.3,
+      "selected_by_percent": 13.4,
       "chance_of_playing": null,
       "news": null
     },
@@ -813,7 +813,7 @@
       "points_horizon": 10.54,
       "web_name": "Jacquet",
       "price": 5.2,
-      "selected_by_percent": 7.9,
+      "selected_by_percent": 8.0,
       "chance_of_playing": 100,
       "news": null
     },
@@ -957,7 +957,7 @@
       "points_horizon": 11.19,
       "web_name": "Gomez",
       "price": 5.0,
-      "selected_by_percent": 4.3,
+      "selected_by_percent": 4.4,
       "chance_of_playing": null,
       "news": null
     },
@@ -1077,7 +1077,7 @@
       "points_horizon": 10.69,
       "web_name": "Silva",
       "price": 5.2,
-      "selected_by_percent": 6.5,
+      "selected_by_percent": 6.6,
       "chance_of_playing": null,
       "news": null
     },
@@ -1101,7 +1101,7 @@
       "points_horizon": 12.21,
       "web_name": "Mateta",
       "price": 6.4,
-      "selected_by_percent": 3.1,
+      "selected_by_percent": 3.2,
       "chance_of_playing": 100,
       "news": null
     },
@@ -1197,7 +1197,7 @@
       "points_horizon": 12.37,
       "web_name": "O.Dango",
       "price": 6.3,
-      "selected_by_percent": 2.4,
+      "selected_by_percent": 2.5,
       "chance_of_playing": null,
       "news": null
     },
@@ -1341,7 +1341,7 @@
       "points_horizon": 10.93,
       "web_name": "Anderson",
       "price": 6.2,
-      "selected_by_percent": 3.5,
+      "selected_by_percent": 3.6,
       "chance_of_playing": 100,
       "news": null
     },
@@ -1485,7 +1485,7 @@
       "points_horizon": 11.66,
       "web_name": "Anthony",
       "price": 5.9,
-      "selected_by_percent": 0.3,
+      "selected_by_percent": 0.4,
       "chance_of_playing": null,
       "news": null
     },
@@ -1677,7 +1677,7 @@
       "points_horizon": 16.23,
       "web_name": "B.Fernandes",
       "price": 11.7,
-      "selected_by_percent": 20.7,
+      "selected_by_percent": 20.6,
       "chance_of_playing": 100,
       "news": null
     },
@@ -1701,7 +1701,7 @@
       "points_horizon": 9.71,
       "web_name": "Barry",
       "price": 5.7,
-      "selected_by_percent": 11.3,
+      "selected_by_percent": 11.2,
       "chance_of_playing": null,
       "news": null
     },
@@ -1725,7 +1725,7 @@
       "points_horizon": 9.25,
       "web_name": "Calafiori",
       "price": 5.6,
-      "selected_by_percent": 40.4,
+      "selected_by_percent": 40.3,
       "chance_of_playing": 100,
       "news": null
     },
@@ -1797,7 +1797,7 @@
       "points_horizon": 11.31,
       "web_name": "Barnes",
       "price": 6.5,
-      "selected_by_percent": 24.1,
+      "selected_by_percent": 24.0,
       "chance_of_playing": null,
       "news": null
     },
@@ -1989,7 +1989,7 @@
       "points_horizon": 9.53,
       "web_name": "Rudoni",
       "price": 5.1,
-      "selected_by_percent": 4.6,
+      "selected_by_percent": 4.5,
       "chance_of_playing": 100,
       "news": null
     },
@@ -2325,7 +2325,7 @@
       "points_horizon": 8.94,
       "web_name": "Van den Berg",
       "price": 4.9,
-      "selected_by_percent": 0.3,
+      "selected_by_percent": 0.4,
       "chance_of_playing": 100,
       "news": null
     },
@@ -2374,30 +2374,6 @@
       "web_name": "Muñoz",
       "price": 5.2,
       "selected_by_percent": 3.8,
-      "chance_of_playing": null,
-      "news": null
-    },
-    {
-      "player_id": 548,
-      "player_name": "Chris Rigg",
-      "team": "SUN",
-      "position": "MID",
-      "opponent": "CRY",
-      "is_home": "HOME",
-      "fixtures": [
-        {
-          "opponent": "CRY",
-          "is_home": "HOME",
-          "predicted_points": 2.88
-        }
-      ],
-      "predicted_points": 2.88,
-      "avg_last_5": 2.0,
-      "status": null,
-      "points_horizon": 8.19,
-      "web_name": "Rigg",
-      "price": 4.7,
-      "selected_by_percent": 0.0,
       "chance_of_playing": null,
       "news": null
     },
@@ -2637,7 +2613,7 @@
       "points_horizon": 12.13,
       "web_name": "Mbeumo",
       "price": 7.6,
-      "selected_by_percent": 12.3,
+      "selected_by_percent": 12.2,
       "chance_of_playing": null,
       "news": null
     },
@@ -2997,7 +2973,7 @@
       "points_horizon": 8.88,
       "web_name": "Suzuki",
       "price": 5.1,
-      "selected_by_percent": 3.9,
+      "selected_by_percent": 3.8,
       "chance_of_playing": null,
       "news": null
     },
@@ -3069,7 +3045,7 @@
       "points_horizon": 8.88,
       "web_name": "Manzambi",
       "price": 6.3,
-      "selected_by_percent": 8.7,
+      "selected_by_percent": 8.6,
       "chance_of_playing": 100,
       "news": null
     },
@@ -3165,30 +3141,6 @@
       "points_horizon": 8.37,
       "web_name": "L.Miley",
       "price": 5.5,
-      "selected_by_percent": 0.1,
-      "chance_of_playing": 100,
-      "news": null
-    },
-    {
-      "player_id": 315,
-      "player_name": "Abdul Fatawu",
-      "team": "IPS",
-      "position": "MID",
-      "opponent": "BHA",
-      "is_home": "AWAY",
-      "fixtures": [
-        {
-          "opponent": "BHA",
-          "is_home": "AWAY",
-          "predicted_points": 2.53
-        }
-      ],
-      "predicted_points": 2.53,
-      "avg_last_5": 1.6,
-      "status": null,
-      "points_horizon": 8.5,
-      "web_name": "Fatawu",
-      "price": 5.4,
       "selected_by_percent": 0.1,
       "chance_of_playing": 100,
       "news": null
@@ -3334,6 +3286,30 @@
       "web_name": "Pedro Porro",
       "price": 5.3,
       "selected_by_percent": 5.3,
+      "chance_of_playing": 100,
+      "news": null
+    },
+    {
+      "player_id": 315,
+      "player_name": "Abdul Fatawu",
+      "team": "IPS",
+      "position": "MID",
+      "opponent": "BHA",
+      "is_home": "AWAY",
+      "fixtures": [
+        {
+          "opponent": "BHA",
+          "is_home": "AWAY",
+          "predicted_points": 2.48
+        }
+      ],
+      "predicted_points": 2.48,
+      "avg_last_5": 1.6,
+      "status": null,
+      "points_horizon": 8.31,
+      "web_name": "Fatawu",
+      "price": 5.3,
+      "selected_by_percent": 0.1,
       "chance_of_playing": 100,
       "news": null
     },
@@ -4154,6 +4130,30 @@
       "news": null
     },
     {
+      "player_id": 548,
+      "player_name": "Chris Rigg",
+      "team": "SUN",
+      "position": "MID",
+      "opponent": "CRY",
+      "is_home": "HOME",
+      "fixtures": [
+        {
+          "opponent": "CRY",
+          "is_home": "HOME",
+          "predicted_points": 2.16
+        }
+      ],
+      "predicted_points": 2.16,
+      "avg_last_5": 2.0,
+      "status": "Doubtful",
+      "points_horizon": 6.14,
+      "web_name": "Rigg",
+      "price": 4.7,
+      "selected_by_percent": 0.0,
+      "chance_of_playing": 75,
+      "news": "Unspecified injury - 75% chance of playing"
+    },
+    {
       "player_id": 203,
       "player_name": "Jaydee Canvot",
       "team": "CRY",
@@ -4269,7 +4269,7 @@
       "points_horizon": 6.99,
       "web_name": "Belloumi",
       "price": 5.1,
-      "selected_by_percent": 7.5,
+      "selected_by_percent": 7.4,
       "chance_of_playing": 100,
       "news": null
     },
@@ -4346,30 +4346,6 @@
       "news": null
     },
     {
-      "player_id": 553,
-      "player_name": "Wilson Isidor",
-      "team": "SUN",
-      "position": "FWD",
-      "opponent": "CRY",
-      "is_home": "HOME",
-      "fixtures": [
-        {
-          "opponent": "CRY",
-          "is_home": "HOME",
-          "predicted_points": 2.01
-        }
-      ],
-      "predicted_points": 2.01,
-      "avg_last_5": 4.6,
-      "status": "Doubtful",
-      "points_horizon": 5.42,
-      "web_name": "Isidor",
-      "price": 5.3,
-      "selected_by_percent": 0.7,
-      "chance_of_playing": 75,
-      "news": "Hamstring injury - 75% chance of playing"
-    },
-    {
       "player_id": 290,
       "player_name": "Regan Slater",
       "team": "HUL",
@@ -4413,7 +4389,7 @@
       "points_horizon": 7.32,
       "web_name": "Kinsky",
       "price": 4.5,
-      "selected_by_percent": 17.2,
+      "selected_by_percent": 17.1,
       "chance_of_playing": null,
       "news": null
     },
@@ -5157,7 +5133,7 @@
       "points_horizon": 7.01,
       "web_name": "McBurnie",
       "price": 5.6,
-      "selected_by_percent": 3.4,
+      "selected_by_percent": 3.3,
       "chance_of_playing": 75,
       "news": "Thigh injury - 75% chance of playing"
     },
@@ -5637,33 +5613,9 @@
       "points_horizon": 5.17,
       "web_name": "Thomas",
       "price": 3.9,
-      "selected_by_percent": 6.3,
+      "selected_by_percent": 6.2,
       "chance_of_playing": 100,
       "news": null
-    },
-    {
-      "player_id": 549,
-      "player_name": "Chemsdine Talbi",
-      "team": "SUN",
-      "position": "MID",
-      "opponent": "CRY",
-      "is_home": "HOME",
-      "fixtures": [
-        {
-          "opponent": "CRY",
-          "is_home": "HOME",
-          "predicted_points": 1.62
-        }
-      ],
-      "predicted_points": 1.62,
-      "avg_last_5": 2.2,
-      "status": "Doubtful",
-      "points_horizon": 4.45,
-      "web_name": "Talbi",
-      "price": 5.2,
-      "selected_by_percent": 0.1,
-      "chance_of_playing": 75,
-      "news": "Hamstring injury - 75% chance of playing"
     },
     {
       "player_id": 282,
@@ -5735,6 +5687,30 @@
       "price": 5.3,
       "selected_by_percent": 0.0,
       "chance_of_playing": null,
+      "news": null
+    },
+    {
+      "player_id": 207,
+      "player_name": "Oscar Mingueza",
+      "team": "CRY",
+      "position": "DEF",
+      "opponent": "SUN",
+      "is_home": "AWAY",
+      "fixtures": [
+        {
+          "opponent": "SUN",
+          "is_home": "AWAY",
+          "predicted_points": 1.59
+        }
+      ],
+      "predicted_points": 1.59,
+      "avg_last_5": 1.6,
+      "status": null,
+      "points_horizon": 4.5,
+      "web_name": "Mingueza",
+      "price": 4.2,
+      "selected_by_percent": 0.0,
+      "chance_of_playing": 100,
       "news": null
     },
     {
@@ -6069,7 +6045,7 @@
       "points_horizon": 5.01,
       "web_name": "Davis",
       "price": 4.0,
-      "selected_by_percent": 5.4,
+      "selected_by_percent": 5.3,
       "chance_of_playing": 100,
       "news": null
     },
@@ -6165,7 +6141,7 @@
       "points_horizon": 4.65,
       "web_name": "Ajer",
       "price": 4.7,
-      "selected_by_percent": 6.0,
+      "selected_by_percent": 5.9,
       "chance_of_playing": 75,
       "news": "Illness - 75% chance of playing"
     },
@@ -6480,6 +6456,30 @@
       "selected_by_percent": 0.0,
       "chance_of_playing": 100,
       "news": null
+    },
+    {
+      "player_id": 553,
+      "player_name": "Wilson Isidor",
+      "team": "SUN",
+      "position": "FWD",
+      "opponent": "CRY",
+      "is_home": "HOME",
+      "fixtures": [
+        {
+          "opponent": "CRY",
+          "is_home": "HOME",
+          "predicted_points": 1.34
+        }
+      ],
+      "predicted_points": 1.34,
+      "avg_last_5": 4.6,
+      "status": "Doubtful",
+      "points_horizon": 3.61,
+      "web_name": "Isidor",
+      "price": 5.3,
+      "selected_by_percent": 0.7,
+      "chance_of_playing": 50,
+      "news": "Hamstring injury - 50% chance of playing"
     },
     {
       "player_id": 418,
@@ -6938,30 +6938,6 @@
       "news": null
     },
     {
-      "player_id": 207,
-      "player_name": "Oscar Mingueza",
-      "team": "CRY",
-      "position": "DEF",
-      "opponent": "SUN",
-      "is_home": "AWAY",
-      "fixtures": [
-        {
-          "opponent": "SUN",
-          "is_home": "AWAY",
-          "predicted_points": 1.19
-        }
-      ],
-      "predicted_points": 1.19,
-      "avg_last_5": 1.6,
-      "status": "Doubtful",
-      "points_horizon": 3.38,
-      "web_name": "Mingueza",
-      "price": 4.2,
-      "selected_by_percent": 0.0,
-      "chance_of_playing": 75,
-      "news": "Unspecified injury - 75% chance of playing"
-    },
-    {
       "player_id": 545,
       "player_name": "Noah Sadiki",
       "team": "SUN",
@@ -7293,7 +7269,7 @@
       "points_horizon": 2.93,
       "web_name": "Konsa",
       "price": 4.6,
-      "selected_by_percent": 18.6,
+      "selected_by_percent": 18.4,
       "chance_of_playing": 100,
       "news": null
     },
@@ -7413,7 +7389,7 @@
       "points_horizon": 2.94,
       "web_name": "Virgil",
       "price": 6.5,
-      "selected_by_percent": 13.7,
+      "selected_by_percent": 13.6,
       "chance_of_playing": 50,
       "news": "Knee injury - 50% chance of playing"
     },
@@ -7557,7 +7533,7 @@
       "points_horizon": 3.58,
       "web_name": "Cunha",
       "price": 7.8,
-      "selected_by_percent": 6.2,
+      "selected_by_percent": 6.1,
       "chance_of_playing": 75,
       "news": "Unspecified injury - 75% chance of playing"
     },
@@ -7701,7 +7677,7 @@
       "points_horizon": 2.92,
       "web_name": "Van Hecke",
       "price": 5.3,
-      "selected_by_percent": 23.0,
+      "selected_by_percent": 22.6,
       "chance_of_playing": 75,
       "news": "Illness - 75% chance of playing"
     },
@@ -8060,7 +8036,7 @@
       "status": null,
       "points_horizon": 2.22,
       "web_name": "Philogene",
-      "price": 5.4,
+      "price": 5.3,
       "selected_by_percent": 0.1,
       "chance_of_playing": 100,
       "news": null
@@ -8114,30 +8090,6 @@
       "news": null
     },
     {
-      "player_id": 649,
-      "player_name": "Ainsley Maitland-Niles",
-      "team": "EVE",
-      "position": "DEF",
-      "opponent": "NFO",
-      "is_home": "AWAY",
-      "fixtures": [
-        {
-          "opponent": "NFO",
-          "is_home": "AWAY",
-          "predicted_points": 0.71
-        }
-      ],
-      "predicted_points": 0.71,
-      "avg_last_5": 0.4,
-      "status": null,
-      "points_horizon": 2.06,
-      "web_name": "Maitland-Niles",
-      "price": 4.4,
-      "selected_by_percent": 0.9,
-      "chance_of_playing": null,
-      "news": null
-    },
-    {
       "player_id": 641,
       "player_name": "Melvin Bard",
       "team": "LEE",
@@ -8158,6 +8110,30 @@
       "web_name": "Bard",
       "price": 4.5,
       "selected_by_percent": 0.0,
+      "chance_of_playing": null,
+      "news": null
+    },
+    {
+      "player_id": 649,
+      "player_name": "Ainsley Maitland-Niles",
+      "team": "EVE",
+      "position": "DEF",
+      "opponent": "NFO",
+      "is_home": "AWAY",
+      "fixtures": [
+        {
+          "opponent": "NFO",
+          "is_home": "AWAY",
+          "predicted_points": 0.69
+        }
+      ],
+      "predicted_points": 0.69,
+      "avg_last_5": 0.4,
+      "status": null,
+      "points_horizon": 1.99,
+      "web_name": "Maitland-Niles",
+      "price": 4.3,
+      "selected_by_percent": 0.9,
       "chance_of_playing": null,
       "news": null
     },
@@ -12619,8 +12595,8 @@
       "team": "SUN",
       "position": "FWD",
       "status": "Doubtful",
-      "chance_of_playing": 75,
-      "news": "Hamstring injury - 75% chance of playing",
+      "chance_of_playing": 50,
+      "news": "Hamstring injury - 50% chance of playing",
       "return_date": null
     },
     {
@@ -12895,7 +12871,7 @@
       "position": "MID",
       "status": "Injured",
       "chance_of_playing": 0,
-      "news": "Hip injury - Unknown return date",
+      "news": "Hip injury - Expected back 26 Dec",
       "return_date": null
     },
     {
@@ -12992,9 +12968,9 @@
       "web_name": "Talbi",
       "team": "SUN",
       "position": "MID",
-      "status": "Doubtful",
-      "chance_of_playing": 75,
-      "news": "Hamstring injury - 75% chance of playing",
+      "status": "Injured",
+      "chance_of_playing": 0,
+      "news": "Hamstring injury - Expected back 16 Jan",
       "return_date": null
     },
     {
@@ -13039,17 +13015,6 @@
       "status": "Injured",
       "chance_of_playing": 0,
       "news": "Knee injury - Unknown return date",
-      "return_date": null
-    },
-    {
-      "player_id": 207,
-      "player_name": "Oscar Mingueza",
-      "web_name": "Mingueza",
-      "team": "CRY",
-      "position": "DEF",
-      "status": "Doubtful",
-      "chance_of_playing": 75,
-      "news": "Unspecified injury - 75% chance of playing",
       "return_date": null
     },
     {
@@ -13171,6 +13136,17 @@
       "status": "Injured",
       "chance_of_playing": 0,
       "news": "Knee injury - Expected back 2 Jan",
+      "return_date": null
+    },
+    {
+      "player_id": 548,
+      "player_name": "Chris Rigg",
+      "web_name": "Rigg",
+      "team": "SUN",
+      "position": "MID",
+      "status": "Doubtful",
+      "chance_of_playing": 75,
+      "news": "Unspecified injury - 75% chance of playing",
       "return_date": null
     }
   ],
@@ -14019,7 +13995,7 @@
       "Ødegaard",
       "ARS",
       "MID",
-      6.6,
+      6.7,
       "a"
     ],
     "16": [
@@ -15623,7 +15599,7 @@
       "CRY",
       "DEF",
       4.2,
-      "d"
+      "a"
     ],
     "208": [
       "Sarr",
@@ -15972,7 +15948,7 @@
       "Maitland-Niles",
       "EVE",
       "DEF",
-      4.4,
+      4.3,
       "a"
     ],
     "654": [
@@ -16623,7 +16599,7 @@
       "Fatawu",
       "IPS",
       "MID",
-      5.4,
+      5.3,
       "a"
     ],
     "316": [
@@ -16644,7 +16620,7 @@
       "Philogene",
       "IPS",
       "MID",
-      5.4,
+      5.3,
       "a"
     ],
     "319": [
@@ -18605,14 +18581,14 @@
       "SUN",
       "MID",
       4.7,
-      "a"
+      "d"
     ],
     "549": [
       "Talbi",
       "SUN",
       "MID",
       5.2,
-      "d"
+      "i"
     ],
     "550": [
       "Jocelin.T",
