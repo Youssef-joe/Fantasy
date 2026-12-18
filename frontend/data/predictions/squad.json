@@ -2,7 +2,7 @@
   "season": "2026-27",
   "gameweek": 16,
   "budget": 100.0,
-  "generated_at": "2026-12-17T12:44:26Z",
+  "generated_at": "2026-12-18T12:22:42Z",
   "horizons": [
     {
       "squad": [
@@ -13,14 +13,14 @@
         368,
         124,
         379,
-        346,
         115,
         60,
         79,
         1,
+        138,
         61,
-        385,
-        598
+        334,
+        385
       ],
       "starting": [
         1,
@@ -33,20 +33,20 @@
         368,
         124,
         379,
-        346
+        79
       ],
       "bench": [
         385,
-        79,
+        138,
         61,
-        598
+        334
       ],
       "captain": 366,
       "vice_captain": 4,
       "formation": "3-5-2",
-      "cost": 99.6,
-      "points": 59.36,
-      "bench_points": 16.75,
+      "cost": 99.5,
+      "points": 59.05,
+      "bench_points": 16.73,
       "key": "gw",
       "label": "GW16",
       "gameweeks": [
@@ -109,14 +109,6 @@
           "points": 4.77,
           "points_this_gw": 4.77
         },
-        "346": {
-          "web_name": "Calvert-Lewin",
-          "team": "LEE",
-          "position": "FWD",
-          "price": 6.4,
-          "points": 4.75,
-          "points_this_gw": 4.75
-        },
         "115": {
           "web_name": "De Cuyper",
           "team": "BHA",
@@ -149,6 +141,14 @@
           "points": 4.34,
           "points_this_gw": 4.34
         },
+        "138": {
+          "web_name": "Kostoulas",
+          "team": "BHA",
+          "position": "FWD",
+          "price": 5.4,
+          "points": 4.31,
+          "points_this_gw": 4.31
+        },
         "61": {
           "web_name": "Truffert",
           "team": "BOU",
@@ -157,6 +157,14 @@
           "points": 4.28,
           "points_this_gw": 4.28
         },
+        "334": {
+          "web_name": "Muharemović",
+          "team": "LEE",
+          "position": "DEF",
+          "price": 5.4,
+          "points": 4.12,
+          "points_this_gw": 4.12
+        },
         "385": {
           "web_name": "Trafford",
           "team": "LEE",
@@ -164,14 +172,6 @@
           "price": 5.2,
           "points": 4.02,
           "points_this_gw": 4.02
-        },
-        "598": {
-          "web_name": "Elvedi",
-          "team": "LEE",
-          "position": "DEF",
-          "price": 4.5,
-          "points": 4.01,
-          "points_this_gw": 4.01
         }
       }
     },
@@ -181,43 +181,43 @@
         4,
         480,
         15,
-        346,
         40,
+        154,
         115,
         60,
         1,
         138,
+        106,
+        598,
         534,
         166,
-        539,
-        57,
-        426
+        529
       ],
       "starting": [
         1,
         4,
         60,
         115,
-        426,
+        154,
         480,
         366,
         40,
         15,
-        346,
+        106,
         166
       ],
       "bench": [
-        57,
+        529,
         138,
-        534,
-        539
+        598,
+        534
       ],
-      "captain": 426,
+      "captain": 154,
       "vice_captain": 480,
       "formation": "3-5-2",
       "cost": 100.0,
-      "points": 170.37,
-      "bench_points": 40.92,
+      "points": 169.22,
+      "bench_points": 43.13,
       "key": "multi",
       "label": "GW16–18",
       "gameweeks": [
@@ -258,14 +258,6 @@
           "points": 14.4,
           "points_this_gw": 5.01
         },
-        "346": {
-          "web_name": "Calvert-Lewin",
-          "team": "LEE",
-          "position": "FWD",
-          "price": 6.4,
-          "points": 13.17,
-          "points_this_gw": 4.75
-        },
         "40": {
           "web_name": "Rogers",
           "team": "CHE",
@@ -273,6 +265,14 @@
           "price": 8.0,
           "points": 14.88,
           "points_this_gw": 4.62
+        },
+        "154": {
+          "web_name": "Palmer",
+          "team": "CHE",
+          "position": "MID",
+          "price": 9.5,
+          "points": 15.63,
+          "points_this_gw": 4.59
         },
         "115": {
           "web_name": "De Cuyper",
@@ -306,6 +306,22 @@
           "points": 11.29,
           "points_this_gw": 4.31
         },
+        "106": {
+          "web_name": "Thiago",
+          "team": "BRE",
+          "position": "FWD",
+          "price": 7.7,
+          "points": 13.22,
+          "points_this_gw": 4.25
+        },
+        "598": {
+          "web_name": "Elvedi",
+          "team": "LEE",
+          "position": "DEF",
+          "price": 4.5,
+          "points": 11.2,
+          "points_this_gw": 4.01
+        },
         "534": {
           "web_name": "Hume",
           "team": "SUN",
@@ -322,29 +338,13 @@
           "points": 13.08,
           "points_this_gw": 3.77
         },
-        "539": {
-          "web_name": "O'Nien",
+        "529": {
+          "web_name": "Roefs",
           "team": "SUN",
-          "position": "DEF",
-          "price": 3.9,
-          "points": 9.4,
-          "points_this_gw": 3.71
-        },
-        "57": {
-          "web_name": "Petrović",
-          "team": "BOU",
           "position": "GKP",
-          "price": 4.5,
-          "points": 9.91,
-          "points_this_gw": 3.54
-        },
-        "426": {
-          "web_name": "B.Fernandes",
-          "team": "MUN",
-          "position": "MID",
-          "price": 11.7,
-          "points": 16.23,
-          "points_this_gw": 3.35
+          "price": 4.8,
+          "points": 10.32,
+          "points_this_gw": 3.77
         }
       }
     }
