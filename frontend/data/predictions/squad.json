@@ -2,7 +2,7 @@
   "season": "2026-27",
   "gameweek": 17,
   "budget": 100.0,
-  "generated_at": "2026-12-23T13:28:50Z",
+  "generated_at": "2026-12-24T13:36:36Z",
   "horizons": [
     {
       "squad": [
@@ -10,17 +10,17 @@
         40,
         106,
         4,
-        124,
+        127,
+        480,
         115,
-        13,
         427,
         504,
-        165,
+        26,
+        249,
         1,
         534,
         496,
-        539,
-        194
+        539
       ],
       "starting": [
         1,
@@ -29,24 +29,24 @@
         504,
         426,
         40,
-        124,
-        13,
+        127,
+        480,
         427,
         106,
-        165
+        26
       ],
       "bench": [
         496,
+        249,
         534,
-        539,
-        194
+        539
       ],
       "captain": 426,
       "vice_captain": 40,
       "formation": "3-5-2",
       "cost": 99.8,
-      "points": 64.15,
-      "bench_points": 13.14,
+      "points": 64.12,
+      "bench_points": 14.15,
       "key": "gw",
       "label": "GW17",
       "gameweeks": [
@@ -85,13 +85,21 @@
           "points": 5.27,
           "points_this_gw": 5.27
         },
-        "124": {
-          "web_name": "Groß",
+        "127": {
+          "web_name": "Gomez",
           "team": "BHA",
           "position": "MID",
-          "price": 6.4,
-          "points": 5.17,
-          "points_this_gw": 5.17
+          "price": 5.1,
+          "points": 4.95,
+          "points_this_gw": 4.95
+        },
+        "480": {
+          "web_name": "Gibbs-White",
+          "team": "NFO",
+          "position": "MID",
+          "price": 8.0,
+          "points": 4.95,
+          "points_this_gw": 4.95
         },
         "115": {
           "web_name": "De Cuyper",
@@ -100,14 +108,6 @@
           "price": 5.8,
           "points": 4.95,
           "points_this_gw": 4.95
-        },
-        "13": {
-          "web_name": "Rice",
-          "team": "ARS",
-          "position": "MID",
-          "price": 7.4,
-          "points": 4.88,
-          "points_this_gw": 4.88
         },
         "427": {
           "web_name": "Mbeumo",
@@ -125,13 +125,21 @@
           "points": 4.78,
           "points_this_gw": 4.78
         },
-        "165": {
-          "web_name": "João Pedro",
-          "team": "CHE",
+        "26": {
+          "web_name": "Havertz",
+          "team": "ARS",
           "position": "FWD",
           "price": 7.5,
-          "points": 4.62,
-          "points_this_gw": 4.62
+          "points": 4.74,
+          "points_this_gw": 4.74
+        },
+        "249": {
+          "web_name": "Barry",
+          "team": "EVE",
+          "position": "FWD",
+          "price": 5.7,
+          "points": 4.14,
+          "points_this_gw": 4.14
         },
         "1": {
           "web_name": "Raya",
@@ -164,14 +172,6 @@
           "price": 3.9,
           "points": 3.18,
           "points_this_gw": 3.18
-        },
-        "194": {
-          "web_name": "Thomas-Asante",
-          "team": "COV",
-          "position": "FWD",
-          "price": 5.0,
-          "points": 3.13,
-          "points_this_gw": 3.13
         }
       }
     },
@@ -181,9 +181,9 @@
         40,
         106,
         4,
+        127,
         480,
         115,
-        127,
         504,
         26,
         366,
@@ -215,8 +215,8 @@
       "captain": 426,
       "vice_captain": 4,
       "formation": "3-5-2",
-      "cost": 99.9,
-      "points": 180.22,
+      "cost": 100.0,
+      "points": 180.48,
       "bench_points": 39.08,
       "key": "multi",
       "label": "GW17–19",
@@ -258,6 +258,14 @@
           "points": 16.45,
           "points_this_gw": 5.27
         },
+        "127": {
+          "web_name": "Gomez",
+          "team": "BHA",
+          "position": "MID",
+          "price": 5.1,
+          "points": 13.42,
+          "points_this_gw": 4.95
+        },
         "480": {
           "web_name": "Gibbs-White",
           "team": "NFO",
@@ -273,14 +281,6 @@
           "price": 5.8,
           "points": 13.38,
           "points_this_gw": 4.95
-        },
-        "127": {
-          "web_name": "Gomez",
-          "team": "BHA",
-          "position": "MID",
-          "price": 5.0,
-          "points": 13.16,
-          "points_this_gw": 4.82
         },
         "504": {
           "web_name": "Vuskovic",
