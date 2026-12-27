@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "updated_at": "2026-12-26T12:45:08Z",
+  "updated_at": "2026-12-27T12:56:45Z",
   "top_n": 20,
   "live": [
     {
@@ -607,7 +607,7 @@
       "mae": 1.038,
       "baseline_mae": 1.157,
       "top20_avg_points": 4.3,
-      "baseline_top20_avg_points": 4.1,
+      "baseline_top20_avg_points": 4.05,
       "oracle_top20_avg_points": 9.8
     },
     {
@@ -616,7 +616,7 @@
       "mae": 1.112,
       "baseline_mae": 1.178,
       "top20_avg_points": 5.15,
-      "baseline_top20_avg_points": 3.2,
+      "baseline_top20_avg_points": 3.0,
       "oracle_top20_avg_points": 11.25
     },
     {
@@ -625,7 +625,7 @@
       "mae": 1.184,
       "baseline_mae": 1.206,
       "top20_avg_points": 3.2,
-      "baseline_top20_avg_points": 4.05,
+      "baseline_top20_avg_points": 4.1,
       "oracle_top20_avg_points": 11.6
     },
     {
@@ -639,20 +639,20 @@
     },
     {
       "gameweek": 17,
-      "n": 686,
-      "mae": 1.261,
-      "baseline_mae": 1.3,
-      "top20_avg_points": 0.0,
-      "baseline_top20_avg_points": 0.1,
-      "oracle_top20_avg_points": 1.0
+      "n": 689,
+      "mae": 1.134,
+      "baseline_mae": 1.176,
+      "top20_avg_points": 2.25,
+      "baseline_top20_avg_points": 3.3,
+      "oracle_top20_avg_points": 10.05
     }
   ],
   "backtest_summary": {
     "gameweeks": 5,
-    "top20_avg_points": 3.46,
-    "baseline_top20_avg_points": 3.21,
-    "oracle_top20_avg_points": 9.05,
-    "mae": 1.136,
-    "baseline_mae": 1.195
+    "top20_avg_points": 3.91,
+    "baseline_top20_avg_points": 3.81,
+    "oracle_top20_avg_points": 10.86,
+    "mae": 1.11,
+    "baseline_mae": 1.17
   }
 }
