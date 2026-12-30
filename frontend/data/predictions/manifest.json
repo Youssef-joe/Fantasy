@@ -1,7 +1,7 @@
 {
   "feed_version": 2,
   "season": "2026-27",
-  "latest_gameweek": 18,
+  "latest_gameweek": 19,
   "available_gameweeks": [
     11,
     12,
@@ -10,8 +10,9 @@
     15,
     16,
     17,
-    18
+    18,
+    19
   ],
-  "deadline_time": "2026-12-29T18:00:00Z",
-  "updated_at": "2026-12-29T14:49:58Z"
+  "deadline_time": "2027-01-01T18:30:00Z",
+  "updated_at": "2026-12-30T13:57:29Z"
 }
