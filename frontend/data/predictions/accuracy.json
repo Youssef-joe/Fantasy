@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "updated_at": "2026-12-30T13:57:30Z",
+  "updated_at": "2026-12-31T14:12:43Z",
   "top_n": 20,
   "live": [
     {
@@ -688,15 +688,113 @@
           "actual": 2
         }
       ]
+    },
+    {
+      "gameweek": 18,
+      "n": 506,
+      "mae": 1.498,
+      "baseline_mae": 1.639,
+      "top20_avg_points": 5.25,
+      "baseline_top20_avg_points": 3.4,
+      "oracle_top20_avg_points": 12.45,
+      "captain": {
+        "player_id": 411,
+        "web_name": "Haaland",
+        "team": "MCI",
+        "predicted": 5.96,
+        "actual": 2
+      },
+      "top_predicted": [
+        {
+          "player_id": 411,
+          "web_name": "Haaland",
+          "team": "MCI",
+          "position": "FWD",
+          "predicted": 5.96,
+          "actual": 2
+        },
+        {
+          "player_id": 426,
+          "web_name": "B.Fernandes",
+          "team": "MUN",
+          "position": "MID",
+          "predicted": 5.92,
+          "actual": 8
+        },
+        {
+          "player_id": 453,
+          "web_name": "Barnes",
+          "team": "NEW",
+          "position": "MID",
+          "predicted": 5.76,
+          "actual": 15
+        },
+        {
+          "player_id": 26,
+          "web_name": "Havertz",
+          "team": "ARS",
+          "position": "FWD",
+          "predicted": 5.19,
+          "actual": 5
+        },
+        {
+          "player_id": 40,
+          "web_name": "Rogers",
+          "team": "CHE",
+          "position": "MID",
+          "predicted": 5.01,
+          "actual": 16
+        },
+        {
+          "player_id": 154,
+          "web_name": "Palmer",
+          "team": "CHE",
+          "position": "MID",
+          "predicted": 5.0,
+          "actual": 3
+        },
+        {
+          "player_id": 379,
+          "web_name": "Isak",
+          "team": "LIV",
+          "position": "FWD",
+          "predicted": 4.88,
+          "actual": 2
+        },
+        {
+          "player_id": 156,
+          "web_name": "Neto",
+          "team": "CHE",
+          "position": "MID",
+          "predicted": 4.82,
+          "actual": 3
+        },
+        {
+          "player_id": 106,
+          "web_name": "Thiago",
+          "team": "BRE",
+          "position": "FWD",
+          "predicted": 4.79,
+          "actual": 15
+        },
+        {
+          "player_id": 13,
+          "web_name": "Rice",
+          "team": "ARS",
+          "position": "MID",
+          "predicted": 4.78,
+          "actual": 2
+        }
+      ]
     }
   ],
   "live_summary": {
-    "gameweeks": 7,
-    "top20_avg_points": 4.35,
-    "baseline_top20_avg_points": 3.96,
-    "oracle_top20_avg_points": 11.18,
-    "mae": 1.421,
-    "baseline_mae": 1.505
+    "gameweeks": 8,
+    "top20_avg_points": 4.46,
+    "baseline_top20_avg_points": 3.89,
+    "oracle_top20_avg_points": 11.34,
+    "mae": 1.43,
+    "baseline_mae": 1.521
   },
   "backtest": [
     {
@@ -737,20 +835,20 @@
     },
     {
       "gameweek": 18,
-      "n": 692,
-      "mae": 1.279,
-      "baseline_mae": 1.322,
-      "top20_avg_points": 0.5,
-      "baseline_top20_avg_points": 1.2,
-      "oracle_top20_avg_points": 8.05
+      "n": 695,
+      "mae": 1.161,
+      "baseline_mae": 1.252,
+      "top20_avg_points": 5.25,
+      "baseline_top20_avg_points": 3.05,
+      "oracle_top20_avg_points": 12.45
     }
   ],
   "backtest_summary": {
     "gameweeks": 5,
-    "top20_avg_points": 3.69,
-    "baseline_top20_avg_points": 3.4,
-    "oracle_top20_avg_points": 10.65,
-    "mae": 1.143,
-    "baseline_mae": 1.199
+    "top20_avg_points": 4.64,
+    "baseline_top20_avg_points": 3.77,
+    "oracle_top20_avg_points": 11.53,
+    "mae": 1.12,
+    "baseline_mae": 1.185
   }
 }
