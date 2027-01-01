@@ -2,7 +2,7 @@
   "season": "2026-27",
   "gameweek": 19,
   "budget": 100.0,
-  "generated_at": "2026-12-31T14:12:41Z",
+  "generated_at": "2027-01-01T14:47:10Z",
   "horizons": [
     {
       "squad": [
@@ -44,7 +44,7 @@
       "captain": 480,
       "vice_captain": 106,
       "formation": "3-4-3",
-      "cost": 99.0,
+      "cost": 99.1,
       "points": 63.02,
       "bench_points": 16.43,
       "key": "gw",
@@ -81,7 +81,7 @@
           "web_name": "Wirtz",
           "team": "LIV",
           "position": "MID",
-          "price": 8.0,
+          "price": 8.1,
           "points": 5.4,
           "points_this_gw": 5.4
         },
@@ -105,7 +105,7 @@
           "web_name": "Isak",
           "team": "LIV",
           "position": "FWD",
-          "price": 9.1,
+          "price": 9.0,
           "points": 5.19,
           "points_this_gw": 5.19
         },
@@ -137,7 +137,7 @@
           "web_name": "Muharemović",
           "team": "LEE",
           "position": "DEF",
-          "price": 5.5,
+          "price": 5.6,
           "points": 4.12,
           "points_this_gw": 4.12
         },
@@ -186,15 +186,15 @@
         156,
         40,
         539,
+        385,
         57,
         453,
         149,
-        226,
         194,
         304
       ],
       "starting": [
-        226,
+        385,
         4,
         115,
         149,
@@ -216,7 +216,7 @@
       "vice_captain": 40,
       "formation": "3-5-2",
       "cost": 100.0,
-      "points": 172.42,
+      "points": 172.21,
       "bench_points": 34.84,
       "key": "multi",
       "label": "GW19–21",
@@ -286,7 +286,7 @@
           "web_name": "Rogers",
           "team": "CHE",
           "position": "MID",
-          "price": 8.1,
+          "price": 8.2,
           "points": 15.7,
           "points_this_gw": 4.25
         },
@@ -297,6 +297,14 @@
           "price": 3.9,
           "points": 8.52,
           "points_this_gw": 3.87
+        },
+        "385": {
+          "web_name": "Trafford",
+          "team": "LEE",
+          "position": "GKP",
+          "price": 5.3,
+          "points": 10.55,
+          "points_this_gw": 3.8
         },
         "57": {
           "web_name": "Petrović",
@@ -321,14 +329,6 @@
           "price": 4.8,
           "points": 11.33,
           "points_this_gw": 3.29
-        },
-        "226": {
-          "web_name": "Pickford",
-          "team": "EVE",
-          "position": "GKP",
-          "price": 5.4,
-          "points": 10.76,
-          "points_this_gw": 2.99
         },
         "194": {
           "web_name": "Thomas-Asante",
